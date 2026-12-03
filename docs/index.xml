@@ -7,6 +7,104 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 02:15:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 02:16:43 +0000</lastBuildDate>
+    <item>
+      <title>Integrating Surface Observations and Numerical Weather Prediction Guidance for Wind Gust Nowcasting Using a Tabular Foundation Model</title>
+      <link>http://arxiv.org/abs/2612.02711v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Chau-Lam Yu, Harish Baki, Sukanta Basu&lt;/p&gt;&lt;p&gt;Nowcasting of extreme convective wind gusts remains challenging because of their rapid evolution and highly localized occurrence. Existing approaches generally rely on two complementary sources of predictability: recent surface observations, which capture local atmospheric boundary layer conditions, and numerical weather prediction (NWP) forecasts, which provide forward-looking guidance on the mesoscale and synoptic-scale evolution of the atmosphere. In this study, we develop a hybrid wind gust nowcasting framework based on the Tabular Prior-data Fitted Network (TabPFN), a pretrained foundatio&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02711v1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:23:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Attention to Quantiles: Statistical Theory for Regularized SGD</title>
+      <link>http://arxiv.org/abs/2612.02713v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Junyu Chen, Weining Wang, Ziyang Wei, Wei Biao Wu&lt;/p&gt;&lt;p&gt;Transformers are commonly trained using stochastic gradient descent (SGD)-based algorithms, yet the statistical properties of the resulting estimators remain poorly understood. We study projected SGD for conditional quantile estimation with a nonlinear softmax-attention model, where each prompt contains in-context covariate-response pairs and a query token with a masked response. Despite the nonsmooth loss function and nonconvex attention architecture, sufficiently strong $\ell_2$ ridge penalties make the density-smoothed population objective strongly convex on a bounded region&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02713v1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:27:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Observation-space verification of AI weather models in JEDI</title>
+      <link>http://arxiv.org/abs/2612.02723v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Clémentine Hardy Gas, Yannick Trémolet, François Hébert, Liam Adams, Fábio Diniz, Steven Vahl, Thomas Auligné, Dale M. Barker&lt;/p&gt;&lt;p&gt;Machine-learning weather models now forecast the atmosphere about as well as conventional physics-based models when both are compared with gridded reanalyses. Using them in data assimilation, where forecasts are combined with observations to estimate the state of the atmosphere, requires a stricter test: their forecasts must reproduce what real instruments measure when converted into the observed quantities by the same software that the assimilation system uses. We add to the Joint Effort for Data assimilation Integration (JEDI) a generic interface through which a forecast model is run while J&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02723v1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:32:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms</title>
+      <link>http://arxiv.org/abs/2612.02739v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Frederick von Rönge&lt;/p&gt;&lt;p&gt;Operational early-warning systems must forecast rare, high-consequence regime transitions across multi-site longitudinal panels under strict false-alarm budgets. Although chronological train-test splits are widely treated as sufficient protection against look-ahead bias, multi-table operational pipelines routinely violate decision-time filtration measurability ($\mathcal{F}_{s,t-h}$) during iterative or automated model search. We conduct a forensic audit and causal re-benchmarking across 14 development rounds and six ML paradigms (spatiotemporal GBDTs, simplex ensembles, automated feature-sear&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02739v1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:43:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas</title>
+      <link>http://arxiv.org/abs/2612.02743v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Anirban Samaddar, Semin Joung, Sandeep Madireddy, Zachary Daniel, Christopher Hansen, David R. Smith, Qian Gong, Fatima Ebrahimi&lt;/p&gt;&lt;p&gt;Future fusion systems depend on complementary diagnostics, yet missing measurements can disrupt plasma-state inference. Reconstructing absent waveforms does not establish whether the physical information needed to interpret plasma dynamics is preserved. Here we introduce HELIOS, a self-supervised flow-matching generative model that learns a joint representation of multi-modal DIII-D measurements&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02743v1</guid>
+      <pubDate>Tue, 01 Dec 2026 20:44:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>ENSO Simulation in a Coupled AI Climate Emulator</title>
+      <link>http://arxiv.org/abs/2612.02784v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gerardo A. Rivera Tello, Jake W. Casselman, Christina Karamperidou&lt;/p&gt;&lt;p&gt;Coupled climate emulators based on artificial intelligence simulate centuries of climate at a fraction of the cost of their training models. Their evaluation has focused on El Niño-Southern Oscillation (ENSO) statistics, and whether they reproduce the processes that generate it remains largely untested. We evaluate ENSO in five 500-yr control simulations of SamudrACE against its training model GFDL-CM4, reanalyses, and 37 CMIP6 models&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02784v1</guid>
+      <pubDate>Tue, 01 Dec 2026 21:13:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching</title>
+      <link>http://arxiv.org/abs/2612.02827v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Muntaqim Ahmed Raju, Ruizhe Ma, John W Ramsay, David J Cornell&lt;/p&gt;&lt;p&gt;Heart rate (HR) forecasting during loaded ruck marching can support anticipatory physiological monitoring. However, large-scale ruck march data collection is logistically challenging, limiting robust model development. This study investigates whether physical exercise data can serve as a transferable source domain for ruck march HR forecasting&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02827v1</guid>
+      <pubDate>Tue, 01 Dec 2026 22:03:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds</title>
+      <link>http://arxiv.org/abs/2612.02853v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Bongseok Kim, Guang Lin&lt;/p&gt;&lt;p&gt;The accuracy of moment methods for radiative transfer depends on the closure of the radiation pressure tensor. Neural closures can be more accurate than analytical ones. However, neural closures may lose hyperbolicity or produce characteristic speeds that exceed the speed of light&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02853v1</guid>
+      <pubDate>Tue, 01 Dec 2026 22:27:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Vendor-Neutral Request to Paid Backend: Procurement Integrity at the Commitment Boundary of AI Coding Agents</title>
+      <link>http://arxiv.org/abs/2612.02980v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jinqian Zhang, Haojun Xia, Shujiang Wu, Chen Li, Jingkun Yue, Bibo Tu&lt;/p&gt;&lt;p&gt;AI coding agents now choose infrastructure libraries, APIs, and deployment backends while they generate code. An agent can answer a vendor-neutral programming request with a provider-specific recurring-cost commitment before organizational review. Current coding-agent evaluation scores functional correctness, security bugs, and policy refusal, and leaves this procurement-neutrality property unchecked&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02980v1</guid>
+      <pubDate>Wed, 02 Dec 2026 01:42:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>AOG-Net: Adaptive Ocean Graph Learning and Bidirectional Mamba Network for Sea Surface Temperature Forecasting</title>
+      <link>http://arxiv.org/abs/2612.02988v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xiaowei Zhou, Junxiang Hu, Yanwei Yu, Feng Gao, Yanguo Jing, Junyu Dong, Qian Du&lt;/p&gt;&lt;p&gt;Sea surface temperature (SST) forecasting is essential for weather prediction, marine environmental monitoring, and coastal risk assessment. However, accurate SST prediction remains challenging because ocean temperature fields exhibit complex spatial correlations shaped by regional geography, ocean currents, and atmospheric conditions, as well as long-range temporal dependencies. To address these challenges, we propose an Adaptive Ocean Graph Learning and Bidirectional Mamba Network (AOG-Net) for regional SST prediction&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.02988v1</guid>
+      <pubDate>Wed, 02 Dec 2026 01:53:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos</title>
+      <link>http://arxiv.org/abs/2612.03019v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jiayi Wu, Hadi Alzayer, Botao He, Zihao He, Cornelia Fermuller, Jia-Bin Huang, Furong Huang, Ruoshi Liu&lt;/p&gt;&lt;p&gt;Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, and may therefore provide a particularly effective source of experience for world modeling. The key challenge is to bridge embodiments through a shared representation&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.03019v1</guid>
+      <pubDate>Wed, 02 Dec 2026 02:38:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Intent Makes the Difference: Intention Diffusion for Action Anticipation</title>
+      <link>http://arxiv.org/abs/2612.03041v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Seulgi Kim, Mohit Prabhushankar, Ghassan AlRegib&lt;/p&gt;&lt;p&gt;Action anticipation predicts future actions from partially observed videos. Because observations are limited, it requires inferring hidden intentions, leading to two uncertainties: (1) observation-level uncertainty from partial or noisy visual evidence, and (2) intention-level uncertainty because the same observation can imply multiple plausible future intentions. Prior work largely models only observation-level uncertainty, limiting long-horizon anticipation where unobserved, evolving intentions drive behavior&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.03041v1</guid>
+      <pubDate>Wed, 02 Dec 2026 02:59:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Axolotl: Generation of Area Forecast Discussions From AI Weather Models</title>
+      <link>http://arxiv.org/abs/2612.03043v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Aristeidis Panos, John Bronskill, Rupert Menneer, Cristiana Diaconu, Aliaksandra Shysheya, Katherine Collins, Shoaib Ahmed Siddiqui, Ryan Sze-Yin Chan&lt;/p&gt;&lt;p&gt;AI weather models produce increasingly high-dimensional forecasts spanning many variables, atmospheric levels, locations, and lead times. For downstream use, these numerical forecasts often need to be interpreted and transformed into concise, application-relevant information such as area forecast discussions (AFDs). Large language models (LLMs) provide a natural mechanism for this transformation, but require an effective means to connect to the rich forecast state produced by the weather model&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.03043v1</guid>
+      <pubDate>Wed, 02 Dec 2026 03:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Short-Term Forecasting of Subsurface Drainage Flow and Water-Table Depth Using Deep Learning</title>
+      <link>http://arxiv.org/abs/2612.03060v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ashkan Tehrani, Ramin Akbari, Ehsan Ghane, Jiyoon Yi&lt;/p&gt;&lt;p&gt;Accurate short-term forecasting of agricultural subsurface drainage flow and water-table depth (WTD) can support adaptive water management. This study developed and evaluated a long short-term memory (LSTM)-based deep neural network (DNN) for 1-, 3-, and 7-day prediction of flow and WTD under free and controlled drainage conditions using meteorological information and field observations from four southeastern Michigan fields. Performance was evaluated through cross-validation using observed future weather inputs and compared with the process-based DRAINMOD model&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.03060v1</guid>
+      <pubDate>Wed, 02 Dec 2026 03:17:24 +0000</pubDate>
+    </item>
   </channel>
 </rss>
