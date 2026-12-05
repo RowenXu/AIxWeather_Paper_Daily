@@ -7,118 +7,90 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:13:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 02:11:29 +0000</lastBuildDate>
     <item>
-      <title>Confidence-Driven Incremental Modality Selection for Efficient Inference with Large Multimodal Models</title>
-      <link>http://arxiv.org/abs/2612.04662v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Md Ibrahim Ibne Alam, Parikshit Ram, Koushik Kar, Horst Samulowitz&lt;/p&gt;&lt;p&gt;The performance of Large Multimodal Models (LMMs) remains inconsistent across data domains and model architectures, with no single model demonstrating clear superiority. Furthermore, the integration of modality-specific encoders (e.g., vision encoders) makes transformer-based multimodal models computationally expensive and prone to high inference latency. Interestingly, many LMMs exhibit strong performance even when operating solely on textual inputs, particularly in tasks where text carries substantial information&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04662v1</guid>
-      <pubDate>Wed, 02 Dec 2026 21:43:59 +0000</pubDate>
+      <title>What Does My Plan Change? Learning Plan-Conditioned Agent Responses from Matched Interventions</title>
+      <link>http://arxiv.org/abs/2612.05887v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Changjie Liu, Zhuolin Liu, Haobo Zhang, Nan Li, Hong Chen&lt;/p&gt;&lt;p&gt;Interactive planners query motion predictors with candidate ego plans, yet these predictors are trained on driving logs in which each state is observed under a single ego plan. We show in simulation that, at a fixed training budget, such supervision leaves a plan-conditioned forecaster nearly blind to the plan. On held-out CARLA scenes, a pretrained forecaster with a plan pathway recovers at most 14% of the agents' response to an alternative plan, even when it is trained on the futures realized under both plans with the same budget as our model&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.05887v1</guid>
+      <pubDate>Thu, 03 Dec 2026 15:14:43 +0000</pubDate>
     </item>
     <item>
-      <title>Relative Atlantic Warming and a La Niña-Like Pacific Trend in the Post-1980 Increase in North Atlantic Hurricane Activity: A Statistical Decomposition</title>
-      <link>http://arxiv.org/abs/2612.04695v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Adam H. Sobel&lt;/p&gt;&lt;p&gt;Atlantic tropical cyclone activity has risen since 1980. We decompose this trend statistically into contributions from two relative sea surface temperature (SST) indices: Main Development Region (MDR) SST minus the tropical mean, which has risen, and Niño3.4 SST minus the tropical mean, which has trended toward La Niña. Sensitivities come from year-to-year covariability in quasi-Poisson regressions; each contribution is a sensitivity times a trend&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04695v1</guid>
-      <pubDate>Wed, 02 Dec 2026 22:29:07 +0000</pubDate>
+      <title>Can Registry Revision Histories Improve Point-in-Time Forecasts of Clinical Trial Progression?</title>
+      <link>http://arxiv.org/abs/2612.06081v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Joonhyuk Cho, Chaoyi Zhao, Andrew W. Lo&lt;/p&gt;&lt;p&gt;Static snapshots of clinical trial registries omit how a record evolved to its current state. To test whether that revision history improves outcome forecasting, we rebuilt 2.80 million point-in-time ClinicalTrials$.$gov trial-quarters from the registry versions posted by each quarter end, and predicted upcoming public reports of trial completion or early stopping (termination or withdrawal) within 6, 12, 24, or 36 months on held-out trials. In the 12-month evaluation (1,460,557 held-out trial-quarters, 2018-2024), adding structured revision history to a baseline of current registry fields and&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06081v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:05:22 +0000</pubDate>
     </item>
     <item>
-      <title>CGMD-IP: Masked Discrete Diffusion over Partial Assignments for Integer Programming</title>
-      <link>http://arxiv.org/abs/2612.04722v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ziyi Zhang, Yorie Nakahira, Guannan Qu&lt;/p&gt;&lt;p&gt;An integer assignment can simplify constraints and restrict the remaining choices, providing information for subsequent predictions. We propose CGMD-IP, a masked discrete diffusion method for integer programming that uses these consequences throughout generation. Each intermediate state represents a partial assignment&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04722v1</guid>
-      <pubDate>Wed, 02 Dec 2026 22:59:13 +0000</pubDate>
+      <title>S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models</title>
+      <link>http://arxiv.org/abs/2612.06133v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jiahang Bai, Leyang Wang, Zixuan Huang, Wenxuan Guo, Xutao Sun, Kaixi Ying, Xiaowen Qin, Ze Chen&lt;/p&gt;&lt;p&gt;Memory-augmented Vision-Language-Action (VLA) models hold strong promise for long-horizon robotic manipulation, yet their effectiveness remains limited by dual sparsity: (1) decisive visual cues are fleeting during execution, and (2) most demonstrated actions are predictable from the current view alone, causing standard action fine-tuning to erode historical readout and action reliance. To tackle this dual-sparsity challenge, we propose S$^2$Mem, a memory framework that enables VLA policies to retain, interpret, and actively act upon past visual evidence. Specifically, S$^2$Mem addresses this &lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06133v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:35:14 +0000</pubDate>
     </item>
     <item>
-      <title>Human-Agent Forensics and Recovery of an Extreme-Scale Climate Dataset</title>
-      <link>http://arxiv.org/abs/2612.04729v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Valentine G. Anantharaj, Isabella Maria Dulá Razzolini&lt;/p&gt;&lt;p&gt;The Oak Ridge Leadership Computing Facility (OLCF) holds the 968 TB archive of the ECMWF IFS Experimental Nature Run at 1 km (XNR1K), of which about 135 TB are the atmospheric winds on 137 model levels at 1.4 km grid spacing. We found that the archived model-level winds are corrupted, most likely during post-processing, with the values multiplied by the cosine of latitude. Checks of fixity (that the stored bits are unchanged) and of metadata would have passed&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04729v1</guid>
-      <pubDate>Wed, 02 Dec 2026 23:06:50 +0000</pubDate>
+      <title>Revisiting Machine Learning for Koopman Operator Methods</title>
+      <link>http://arxiv.org/abs/2612.06148v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; João Böger, Oskar Bohn Lassen, Niccolò Zagli, Simon Driscoll, Francisco Camara Pereira&lt;/p&gt;&lt;p&gt;Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the latter iterates a nonlinear state-update map and does not use the full matrix&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06148v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:41:48 +0000</pubDate>
     </item>
     <item>
-      <title>Instrument intercomparison of in situ water vapor measurements in the UTLS during the ACCLIP aircraft campaign</title>
-      <link>http://arxiv.org/abs/2612.04739v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Carly KleinStern, Benjamin Clouser, Adrien Desmoulin, Glenn Diskin, David Sayres, Elisabeth Moyer&lt;/p&gt;&lt;p&gt;The small amount of water vapor in the dry upper troposphere / lower stratosphere (UTLS) is important for chemistry and radiation, but measuring it accurately has been challenging. Airborne science campaigns since the 1990s, often yielded discrepancies of 10-to-15 % between in situ water vapor instruments. We present here a detailed intercomparison of UTLS water vapor measurements during a recent campaign, the 2022 Asian Summer Monsoon Chemical and Climate Impacts Project (ACCLIP), which reveals much better agreement&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04739v1</guid>
-      <pubDate>Wed, 02 Dec 2026 23:17:54 +0000</pubDate>
+      <title>The Oxygen Fugacity Gradient of Rocky Worlds</title>
+      <link>http://arxiv.org/abs/2612.06151v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Meng Tian, Kevin Heng, Fabrice Gaillard, Marie-Louise Lykke Nielsen, Stephen J. Mojzsis&lt;/p&gt;&lt;p&gt;Oxygen fugacity is a key controlling parameter in rocky bodies (Solar system planets and moons, and exoplanets), as it describes the oxidation state of their mantles and how this is chemically expressed as secondary or hybrid atmospheres. Yet, several fundamental aspects of its theoretical behavior have received insufficient attention in the exoplanet literature, which we elucidate using a toy model consisting only of iron and oxygen. Our toy model has two components: a structure model (for computing temperatures and pressures across the rocky body) and a thermodynamic model&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06151v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:42:53 +0000</pubDate>
     </item>
     <item>
-      <title>SpeedForce: Hardware-Aligned Message Passing for Neural Network Interatomic Potentials</title>
-      <link>http://arxiv.org/abs/2612.04770v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Matthew Raffel, Alex Mote, Aaron Goyal, Lizhong Chen&lt;/p&gt;&lt;p&gt;We introduce SpeedForce, a highly efficient neural network interatomic potential (NNIP) for molecular dynamics that is up to $72.7\times$ faster at calculating energies and atomic forces than leading NNIPs, with comparable or better accuracy. Molecular dynamics is widely used in chemistry, materials science, and biophysics. Its repeated evaluation of energies and forces makes per-evaluation cost critical&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04770v1</guid>
-      <pubDate>Thu, 03 Dec 2026 00:36:58 +0000</pubDate>
+      <title>Ocean boundary forecasts enhance hybrid dynamical-AI seasonal prediction</title>
+      <link>http://arxiv.org/abs/2612.06156v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yanbo Nie, Agniv Sengupta, Duncan Watson-Parris, Michael J. DeFlorio, Luca Delle Monache&lt;/p&gt;&lt;p&gt;Seasonal precipitation prediction is essential for climate-risk preparedness but remains challenging, motivating the exploration of the potential of hybrid dynamical-artificial intelligence (AI) atmospheric models with forecast-evolving boundary conditions. We drive NeuralGCM with forecasted sea surface temperature and sea ice anomalies superimposed on climatology from reanalysis, and evaluate its hindcasts against a simplified forcing configuration with persistence and a dynamical prediction system, SEAS5, that provides the boundary conditions. Evolving forcing improves circulation and precip&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06156v1</guid>
+      <pubDate>Thu, 03 Dec 2026 17:44:37 +0000</pubDate>
     </item>
     <item>
-      <title>PsyCogSim: Creating and Evaluating Psychiatry Interview Transcript Generation using Cognitive Model based Synthetic Patient Simulation</title>
-      <link>http://arxiv.org/abs/2612.04775v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Akshaj Sachdeva, Jeffrey LeDue, Federico Bolanos, Joseph Tham, Timothy H. Murphy&lt;/p&gt;&lt;p&gt;Large Language Model (LLM) based simulated patients can scale psychiatric interview research and training, but many lack stable psychological mechanisms across turns. We present PsyCogSim, a multi-agent synthetic psychiatric interview system that uses a cognitive behavioral therapy (CBT)-informed cognitive model. The cognitive model guides emotional appraisal, disclosure, avoidance, defensiveness, coping, and interpersonal sensitivity&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04775v1</guid>
-      <pubDate>Thu, 03 Dec 2026 00:52:02 +0000</pubDate>
+      <title>Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage</title>
+      <link>http://arxiv.org/abs/2612.06178v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Bo Li, Junwei Ma, Samuel Brody, Xiangpeng Li, Ali Mostafavi&lt;/p&gt;&lt;p&gt;Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unavailable at regional scale, while data-driven models may learn event-specific patterns from limited, heterogeneous observations. Moreover, spatial priorities are typically derived from absolute damage estimates without optimizing severity ranking&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06178v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:04:13 +0000</pubDate>
     </item>
     <item>
-      <title>Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection</title>
-      <link>http://arxiv.org/abs/2612.04779v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Alexander Khrabry, Igor Kaganovich&lt;/p&gt;&lt;p&gt;A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across features of vastly different scales. Hierarchical multiresolution encoder-decoder architectures, such as convolutional U-Nets or Swin U-Nets, efficiently learn multiscale interactions by processing features at corresponding scale levels while maintaining a computational cost that scales linearly with system size. Skip connections transfer same-scale information from the encoder to the decoder&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04779v1</guid>
-      <pubDate>Thu, 03 Dec 2026 01:03:18 +0000</pubDate>
+      <title>Neglecting mesoscale emission plumes underestimates aerosol-cloud-climate cooling</title>
+      <link>http://arxiv.org/abs/2612.06265v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Benjamin Hernandez, Johanna Mayer, Franziska Glassmeier&lt;/p&gt;&lt;p&gt;Stratocumulus are a major source of uncertainty for recent and future trends in aerosol-cloud-climate cooling because anthropogenic aerosols can modulate non-linear transitions in their radiative properties. Using a physics-informed, multiscale dynamical system that generalizes detailed simulation data, we show that such transitions are notably more sensitive to perturbations in initial than in boundary conditions. From recent satellite data, we estimate that stratocumulus initial conditions are perturbed by mesoscale plumes of anthropogenic aerosol in at least 3% of cases&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06265v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:48:49 +0000</pubDate>
     </item>
     <item>
-      <title>A Generalist World Model of Human Anatomy from Sparse Medical Observations</title>
-      <link>http://arxiv.org/abs/2612.04833v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ziqi Wen, Ting Xu, Aidi Lin, Kai Yu, Jiawei Liang, Jiayu Feng, Yuliang Wei, Zhi Da Soh&lt;/p&gt;&lt;p&gt;Medical images provide partial observations of human anatomy, yet whether artificial intelligence can model the underlying anatomy of an individual patient from incomplete observations remains largely unexplored. Here we introduce VESALIUS, a generalist anatomical world model that infers a spatially grounded, patient-specific anatomical state from sparse medical observations. This shared representation supports prediction of unobserved views across space, imaging conditions and time, clinical measurement, reliability assessment and acquisition guidance&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04833v1</guid>
-      <pubDate>Thu, 03 Dec 2026 02:13:15 +0000</pubDate>
+      <title>RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos</title>
+      <link>http://arxiv.org/abs/2612.06297v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang, Claudia D'Arpino, Christian Jacobsen, Yashraj Narang&lt;/p&gt;&lt;p&gt;For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, th&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06297v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:57:03 +0000</pubDate>
     </item>
     <item>
-      <title>TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models</title>
-      <link>http://arxiv.org/abs/2612.04835v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vaibhav Achar, Jathin Shettigar Nagabhushan, Abhishek Bhardwaj, Saptarshi Sengupta&lt;/p&gt;&lt;p&gt;Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04835v1</guid>
-      <pubDate>Thu, 03 Dec 2026 02:14:26 +0000</pubDate>
+      <title>MINDI: The Missing Instance Dimension in Visual Foundation Models</title>
+      <link>http://arxiv.org/abs/2612.06304v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Florent Chiaroni, Ola Ahmad&lt;/p&gt;&lt;p&gt;Modern visual foundation models have demonstrated remarkable semantic representation capabilities. Yet, their dense features often lack the instance-level discrimination needed to separate individual objects, particularly those belonging to the same category. As a result, extracting instance-level predictions from frozen backbones commonly requires sophisticated task-specific decoders&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06304v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:59:00 +0000</pubDate>
     </item>
     <item>
-      <title>The Budget Decides the Drafter: Cross-Entropy Rates for Speculative Decoding</title>
-      <link>http://arxiv.org/abs/2612.04869v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Taiheng Pan&lt;/p&gt;&lt;p&gt;Speculative decoding lets a small drafter propose tokens that a large target model verifies without changing its output distribution. Serving systems run one drafter at budgets from three-token chains to trees of hundreds of nodes, yet drafters are trained and compared with a single number. We show that the right number depends on the budget&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04869v1</guid>
-      <pubDate>Thu, 03 Dec 2026 02:55:16 +0000</pubDate>
+      <title>Sphere Encoders for One-Step Text-to-Image Generation</title>
+      <link>http://arxiv.org/abs/2612.06311v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ruchit Rawal, Menglin Jia, Kaiyu Yue, Tom Goldstein&lt;/p&gt;&lt;p&gt;One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual encoder&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06311v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:59:22 +0000</pubDate>
     </item>
     <item>
-      <title>A general Bayesian two-stage rating system for inferring teams and individuals from paired comparisons</title>
-      <link>http://arxiv.org/abs/2612.04891v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Robert Hsuan-Fu Hua, Ruby Chiu-Hsing Weng&lt;/p&gt;&lt;p&gt;Learning how to rank has been the area of a renewed interest in the machine learning community. For ranking from paired comparisons, two popular rating systems are Elo and Glicko. These two systems and their variants have been successfully used by a variety of leagues organized around two-player games, and Elo is particular beloved because of its elegancy and interpretability&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04891v1</guid>
-      <pubDate>Thu, 03 Dec 2026 03:13:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gaussian process forecasting of fiscal revenue: probabilistic forecasts from short annual series</title>
-      <link>http://arxiv.org/abs/2612.04903v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jia Cai&lt;/p&gt;&lt;p&gt;Budget offices forecast fiscal revenue from short annual series and many collinear candidate predictors. Gaussian process (GP) regression suits this setting: it learns a flexible relation between revenue growth and economic indicators from few observations and returns a full predictive distribution. We give, to our knowledge, the first out-of-sample evaluation of GP regression for fiscal revenue&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04903v1</guid>
-      <pubDate>Thu, 03 Dec 2026 03:25:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Deterministic and Probabilistic Spatio-Temporal Interaction Order Prediction from Human Mobility</title>
-      <link>http://arxiv.org/abs/2612.04908v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jing Li, Abed Matinpour, Manos Papagelis&lt;/p&gt;&lt;p&gt;Forecasting future interactions among moving agents--who meets whom, where, when, for how long, and in what order--supports epidemic modeling, crowd management, and urban planning. Existing mobility forecasting methods mainly model individual trajectories, while temporal link prediction often omits locations and durations. Moreover, mobility uncertainty allows multiple plausible interaction sequences from the same observations&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04908v1</guid>
-      <pubDate>Thu, 03 Dec 2026 03:30:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>ICE-T: An Integrated Ice Crystal Embeddings and Thermodynamics Dataset</title>
-      <link>http://arxiv.org/abs/2612.04939v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Joseph Ko, Hariprasath Govindarajan, Fredrik Lindsten, Vanessa Przybylo, Kara Sulia, Marcus van Lier-Walqui, Kara Lamb&lt;/p&gt;&lt;p&gt;Cloud microphysical processes remain a major source of uncertainty within atmospheric models, particularly for ice-containing clouds. Although in situ microphysical measurements have been collected during numerous airborne field campaigns, datasets from different instruments and campaigns often remain fragmented, limiting systematic multi-campaign analyses. We present a harmonized, multi-campaign dataset that integrates ice crystal imagery from Cloud Particle Imagers (CPI) with co-located thermodynamic measurements&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04939v1</guid>
-      <pubDate>Thu, 03 Dec 2026 04:02:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Predict the Product, Not the Observation: Product-Level World Models for Coding Agents</title>
-      <link>http://arxiv.org/abs/2612.04946v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Qingyao Li, Xinyi Dai, Di Yin, Xing Sun, Weiwen Liu, Weinan Zhang, Yong Yu&lt;/p&gt;&lt;p&gt;World models predict how an environment changes in response to actions, helping LLM agents plan and learn. Existing agent world models mostly predict the next observation. For coding agents, however, observations often fail to reflect meaningful changes in program behavior: an edit returns the same confirmation whether or not it fixes a bug, and local tests can disagree with official outcomes&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.04946v1</guid>
-      <pubDate>Thu, 03 Dec 2026 04:12:17 +0000</pubDate>
+      <title>LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration</title>
+      <link>http://arxiv.org/abs/2612.06318v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang, Cheng-Kuan Lin, Yu-Chee Tseng, Yu-Lun Liu&lt;/p&gt;&lt;p&gt;Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.06318v1</guid>
+      <pubDate>Thu, 03 Dec 2026 18:59:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
