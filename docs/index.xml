@@ -7,104 +7,97 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:11:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 02:14:49 +0000</lastBuildDate>
     <item>
-      <title>A Small-Model Approach to Zero-Shot Perturbation Response Prediction</title>
-      <link>http://arxiv.org/abs/2612.12026v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yusif Mukhtarov, Aleksandr Sharipov, Igor Molybog&lt;/p&gt;&lt;p&gt;Predicting a genetic perturbation's response is a central open problem in cell modeling. Much recent progress has come from training large generative models on extensive single-cell datasets. We examine whether such scale is necessary&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12026v1</guid>
-      <pubDate>Mon, 07 Dec 2026 20:15:15 +0000</pubDate>
+      <title>TimeH2O: A Foundation Model for Time Series Forecasting</title>
+      <link>http://arxiv.org/abs/2612.13597v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Branden Murray, Brendan Artley, Fatih Ozturk, Laura Fink, Mark Landry, Mathias Müller, Olivier Grellier, Pascal Pfeiffer&lt;/p&gt;&lt;p&gt;We present TimeH2O, a foundation model for zero-shot probabilistic forecasting trained on a mixture of real time series and series drawn from a prior over temporal causal models. Each draw from this prior specifies how patterns such as trends and seasonal cycles evolve within a series and how changes in one series propagate to another. As a prior-data fitted network, TimeH2O learns to estimate future quantiles from the observed history of each series&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13597v1</guid>
+      <pubDate>Tue, 08 Dec 2026 17:57:48 +0000</pubDate>
     </item>
     <item>
-      <title>Kinodynamic Motion Diffusion via Temporal-Difference Learning</title>
-      <link>http://arxiv.org/abs/2612.12040v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Firas Al-Hafez, Matteo Pirotta, Jan Peters, Alessandro Lazaric&lt;/p&gt;&lt;p&gt;Autoregressive motion diffusion models act as kinematic world models, typically controlled through in-distribution conditioning such as a future pose of the same recorded trajectory. Such models must generalise to compose motions that do not appear together in one demonstration, and their plans ignore what a robot can execute. We introduce Temporal-Difference Motion Diffusion (TD-MD), which treats the world model as the transition of a goal-conditioned decision problem&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12040v1</guid>
-      <pubDate>Mon, 07 Dec 2026 20:26:29 +0000</pubDate>
+      <title>TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification</title>
+      <link>http://arxiv.org/abs/2612.13610v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Etienne Le Naour, Tahar Nabil, Nicolas Vautier&lt;/p&gt;&lt;p&gt;Time series foundation models have recently demonstrated strong zero-shot forecasting capabilities, but their potential extends beyond forecasting to other fundamental tasks, including imputing missing observations and extracting representations for downstream applications. This report presents TS-ICL v2, the second generation of TS-ICL, a time-indexed In-Context Learning encoder--regressor Transformer (39M parameters) that unifies forecasting and imputation as timestamp-aligned regression, while also learning general-purpose representations for time series classification.TS-ICL v2 introduces &lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13610v1</guid>
+      <pubDate>Tue, 08 Dec 2026 18:02:52 +0000</pubDate>
     </item>
     <item>
-      <title>Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models</title>
-      <link>http://arxiv.org/abs/2612.12055v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Anagh Pandya, Anirban Samaddar, Aidan Simpson, Zhongyuan Zhang, Alexander P. Ji, Michael Maire, Aggelos K. Katsaggelos, Sandeep Madireddy&lt;/p&gt;&lt;p&gt;Autoencoders that compress astronomical spectra into compact latent tokens are a key building block for multimodal foundation models. Still, standard reconstruction objectives tend to smooth over the narrow emission lines that carry most of the information about the underlying physics. In this study, we show that quantization in state-of-the-art convolutional spectrum autoencoders worsens emission line reconstruction&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12055v1</guid>
-      <pubDate>Mon, 07 Dec 2026 20:35:39 +0000</pubDate>
+      <title>Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations</title>
+      <link>http://arxiv.org/abs/2612.13810v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Weijie Zhou, Yuyang Zhang, Zibo Zhang, Chengwei Zhu, Yufei Huang, Zeyu Huang, Yuchun Guo, Haitao Lin&lt;/p&gt;&lt;p&gt;Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterrupted perception-action loop balancing cognitive capability, responsiveness, and compute cost, avoiding per-step deliberation and fixed schedules that waste idle calls or miss critical events. We present Hy-Embodied-Apexio-1.0, a stratified embodied architecture decoupling an on-demand cognition tier from an always-on perception-action (PerAction) core via top-down delegation and bottom-up escalation&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13810v1</guid>
+      <pubDate>Tue, 08 Dec 2026 18:03:28 +0000</pubDate>
     </item>
     <item>
-      <title>Scalable Simulation of Humanoid Walking on Sand with Learned Contact</title>
-      <link>http://arxiv.org/abs/2612.12146v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mohammad Amin Nabian, Mohammadmehdi Ataei, Junnosuke Kamohara, Clemens Schwarke, Yunrong Guo, Yashraj Narang, Gilles Daviet, Sanjay Choudhry&lt;/p&gt;&lt;p&gt;Training humanoid walking policies on sand requires predicting how yielding terrain changes foot contact forces. The material point method (MPM) resolves this interaction accurately, but simulating particles makes policy training expensive. We test whether explicit particles can be replaced during training by the deforming local sand surface, the geometry of the intruding body, and its recent motion&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12146v1</guid>
-      <pubDate>Mon, 07 Dec 2026 22:09:24 +0000</pubDate>
+      <title>Engineering Markov Blankets for Clinical Triage: Triadic Active Inference Analysis of Interactive Scheduling Artifacts</title>
+      <link>http://arxiv.org/abs/2612.13629v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Cumhur Erkut, Daniel Zielasko&lt;/p&gt;&lt;p&gt;Interactive decision-support systems in safety-critical domains such as Emergency Department (ED) triage are usually evaluated through aggregate throughput metrics. In this paper, we formulate a general computational interaction model for auditing interactive scheduling artifacts as an asymmetric triadic Active Inference system. We couple a Designer (policy architect), an Artifact (triage scheduling interface), and Users (four parallel clinician archetypes) under the DAU framework across interlocked Markov blankets&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13629v1</guid>
+      <pubDate>Tue, 08 Dec 2026 18:15:34 +0000</pubDate>
     </item>
     <item>
-      <title>Robustness from the Prior: Regression in Context from Contaminated Tables</title>
-      <link>http://arxiv.org/abs/2612.12150v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Lei Li&lt;/p&gt;&lt;p&gt;Tabular foundation models predict a new row from the rows of a table that they read as context. They are trained on synthetic tables without recording errors. We show that when a real table does contain errors, a predictor that is consistent for the distribution of the rows learns the distribution of the recorded outcomes, errors included&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12150v1</guid>
-      <pubDate>Mon, 07 Dec 2026 22:15:10 +0000</pubDate>
+      <title>OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents</title>
+      <link>http://arxiv.org/abs/2612.13675v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu&lt;/p&gt;&lt;p&gt;As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of a long-horizon task. We propose OSCP (Ordered State-Change Prediction), an auxiliary prediction method for RL of foundation model agents&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13675v1</guid>
+      <pubDate>Tue, 08 Dec 2026 18:54:25 +0000</pubDate>
     </item>
     <item>
-      <title>Tokenized Neural Fields: Structured Representations of Continuous Signals</title>
-      <link>http://arxiv.org/abs/2612.12185v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Azmi Haider, Dan Rosenbaum&lt;/p&gt;&lt;p&gt;We introduce Tokenized Neural Fields (TNF), a unified framework for representing continuous signals through a compact set of learnable tokens. The tokens are optimized against a shared coordinate-conditioned decoder. Unlike encoder-based pipelines or global latent codes, TNF provides a structured tokenization in which tokens interact with coordinate queries via cross-attention&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12185v1</guid>
-      <pubDate>Mon, 07 Dec 2026 23:00:37 +0000</pubDate>
+      <title>Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation</title>
+      <link>http://arxiv.org/abs/2612.13678v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser&lt;/p&gt;&lt;p&gt;Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, motion, timing, stacking order, and camera movement) in a unified control space that can be used to supervise a video generator, and (ii) be easy for users and LLM agents to author and revise predictab&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13678v1</guid>
+      <pubDate>Tue, 08 Dec 2026 18:55:21 +0000</pubDate>
     </item>
     <item>
-      <title>GNN-GVAE pipeline for DNA-gyrase inhibitor antibiotic discovery: a case study on ChEMBL data</title>
-      <link>http://arxiv.org/abs/2612.12201v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mohamed Maharoof, Alireza Daneshkhah, Amir Ghajar, Fei He, Omid Chatrabgoun&lt;/p&gt;&lt;p&gt;A DNA gyrase inhibitor antibiotic is a type of antibacterial drug that kills bacteria by blocking the DNA gyrase enzyme, which bacteria need to copy and repair their DNA. Discovering new drugs in this class is critically important because they offer a potent way to combat resistant bacterial infections, especially for Gram negative bacteria like E. coli, where many existing antibiotics are failing&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12201v1</guid>
-      <pubDate>Mon, 07 Dec 2026 23:18:25 +0000</pubDate>
+      <title>DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation</title>
+      <link>http://arxiv.org/abs/2612.13879v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mohammad Amin Nabian, Albert Matveev, Mohammadmehdi Ataei, Rishikesh Ranade, Abouzar Ghasemi, Ira Shokar, David Wheater, Shamal Thakar&lt;/p&gt;&lt;p&gt;Crashworthiness analysis relies on repeated finite-element impact simulations to evaluate how vehicle designs protect occupants, making fast AI surrogates valuable for design exploration. We study time-conditional prediction, which maps an undeformed mesh, its nodal features, and a query time directly to a deformed shape. Although GeoTransolver achieves state-of-the-art accuracy on industrial crash benchmarks, its time-conditional predictions exhibit local surface noise, temporally inconsistent motion, and shells passing through one another&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.13879v1</guid>
+      <pubDate>Tue, 08 Dec 2026 19:11:09 +0000</pubDate>
     </item>
     <item>
-      <title>VSGL: Efficient Graph Regression and Classification via Dual-Branch Hyperdimensional Encoding</title>
-      <link>http://arxiv.org/abs/2612.12207v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Hamed Poursiami, Shay Snyder, Guojing Cong, Thomas Potok, Maryam Parsa&lt;/p&gt;&lt;p&gt;Hyperdimensional Computing (HDC) offers a lightweight alternative to Graph Neural Networks (GNNs) for graph learning, yet its capabilities beyond graph classification remain underexplored. This work introduces the Vector Symbolic Graph Learner (VSGL), a unified HDC framework supporting graph classification as well as single- and multi-target graph regression. VSGL encodes each graph through two complementary branches, one describing attributed local substructures and the other describing the structural roles of nodes, and fuses them into a single graph hypervector without any trainable encoder&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12207v1</guid>
-      <pubDate>Mon, 07 Dec 2026 23:27:34 +0000</pubDate>
+      <title>Knowledge distillation on regression tasks for healthcare time series using neural ordinary differential equations</title>
+      <link>http://arxiv.org/abs/2612.14033v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Cristian Diaz-Garces, David Romo-Bucheli&lt;/p&gt;&lt;p&gt;Foundational machine learning models trained on vast unsupervised data have advanced time-series forecasting, but their large amount of parameters increase training time and hinders deployment on limited hardware. Knowledge distillation is a method that allows to ``transfer" knowledge contained in a large cumbersome model to another, frequently lighter and with a different architecture. We propose a knowledge distillation method for time-series regression that uses a novel loss measuring the divergence between distributions of residuals: differences between student model outputs and ground tru&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.14033v1</guid>
+      <pubDate>Tue, 08 Dec 2026 22:10:35 +0000</pubDate>
     </item>
     <item>
-      <title>Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits</title>
-      <link>http://arxiv.org/abs/2612.12218v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Taisuke Katayose&lt;/p&gt;&lt;p&gt;Modern deep learning relies on multi-layer backpropagation, sequence-length activation buffers, global normalization (Softmax or partition functions), and often modality-specific network architectures. We propose a modality-agnostic, general-purpose local unsupervised learning architecture that operates on arbitrary bidirectional and cyclic neural graphs using strictly 1-hop local updates---without backpropagation, global Softmax or model-sampling phases, external labels, or sequence-length history storage. Part I (Sections 1--4) develops a distribution-agnostic general theory uniting four ele&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12218v1</guid>
-      <pubDate>Mon, 07 Dec 2026 23:45:22 +0000</pubDate>
+      <title>The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers</title>
+      <link>http://arxiv.org/abs/2612.14046v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Nguyen Huu Danh&lt;/p&gt;&lt;p&gt;Emergent algorithms can arise in neural networks trained on simple tasks. Twenty-five small transformers (1-layer, no LayerNorm) trained to solve $a^{b} \bmod p$ over a range of primes $p$ exhibit perfect generalization after grokking. We reverse engineer the emergent mechanism and find that the model first rewrites the answer as $g^γ$, and $γ= \log_{g}(a) \cdot b \bmod q$, where $q = p-1$ and $g$ is a primitive root of $p$&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.14046v1</guid>
+      <pubDate>Tue, 08 Dec 2026 22:24:12 +0000</pubDate>
     </item>
     <item>
-      <title>PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale</title>
-      <link>http://arxiv.org/abs/2612.12226v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Christophe Thomassin, Marçal Comajoan Cara, Margarita Geleta, David Bonet, Benet Oriol Sabat, Daniel Mas Montserrat, Alexander G. Ioannidis&lt;/p&gt;&lt;p&gt;Precision medicine relies on integrating diverse patient data, including genetic variants, clinical phenotypes, and medical imaging, to inform personalized prevention, diagnosis, and treatment. However, learning general patient-level representations from these heterogeneous modalities remains challenging due to their high dimensionality and pervasive missingness. We propose Precision Medicine 1 (PM1), a multimodal foundation model that learns patient-level representations across genetic, clinical, and imaging data from 337,129 individuals in the UK Biobank, with a focus on ocular and systemic &lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12226v1</guid>
-      <pubDate>Tue, 08 Dec 2026 00:03:31 +0000</pubDate>
+      <title>Skill Discovery as a New Mode of Transcendence in AI models</title>
+      <link>http://arxiv.org/abs/2612.14182v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Nazim Abdeerhmane Aouni&lt;/p&gt;&lt;p&gt;Understanding when artificial intelligence systems use skills beyond those demonstrated by their training sources is an important research question. Prior work on transcendence has studied gains from denoising, selection, generalization, and composition, while leaving skill discovery as an open question. We formalize skill discovery relative to a closure of expert behaviors and introduce a controllable framework based on sorting trajectories, where expert algorithms and their compositions can be checked explicitly&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.14182v1</guid>
+      <pubDate>Wed, 09 Dec 2026 02:11:20 +0000</pubDate>
     </item>
     <item>
-      <title>The Nature of Optimization in Deep Learning</title>
-      <link>http://arxiv.org/abs/2612.12284v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yiheng Zhang, Kaiyan Zhao, Yiming Wang, Leong Hou U&lt;/p&gt;&lt;p&gt;Late in training, gradients can remain large while the loss barely falls. Has the optimizer exhausted the available descent and settled into an oscillation around a local minimum? To answer this, we ask what motion remains after several updates. Movement can cancel in one direction and accumulate in another&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12284v1</guid>
-      <pubDate>Tue, 08 Dec 2026 01:16:20 +0000</pubDate>
+      <title>HeteroMix: Dominance-Aware Time-Frequency Fusion for Heterogeneous Multivariate Time Series Forecasting</title>
+      <link>http://arxiv.org/abs/2612.14203v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Furong Peng, Zhaotong Meng, Enshuang Wang, Xuan Lu&lt;/p&gt;&lt;p&gt;In multivariate forecasting, channels may follow different patterns, and the balance between trend and periodic behavior may change over time within a channel. HeteroMix addresses this variation through parallel temporal and spectral forecasts without imposing a fixed additive decomposition. Both branches process channels independently with shared parameters&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.14203v1</guid>
+      <pubDate>Wed, 09 Dec 2026 02:33:16 +0000</pubDate>
     </item>
     <item>
-      <title>RaPID: A Zero-Shot Radiation Pattern Surrogate Model Using Artificial Intelligence for Phased Array Antenna Design</title>
-      <link>http://arxiv.org/abs/2612.12307v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mohammed Ayman Habib, Yi-Ching Liao, Natalie Hicks, Shruti Chakraborty, Hossein Naghavi, Morteza Fayazi&lt;/p&gt;&lt;p&gt;Accurate phased-array antenna design depends on full-wave electromagnetic simulations, whose computational cost increases dramatically with antenna array size. Machine Learning (ML) is an established method for replacing expensive and time-consuming numerical simulations in design automation. Most existing ML approaches used as surrogate models for antenna radiation modeling support only a fixed array size&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12307v1</guid>
-      <pubDate>Tue, 08 Dec 2026 01:40:41 +0000</pubDate>
+      <title>How Many Failures Make a Problem Hard? Sampling-Aware Filter-by-Failure Benchmark Construction</title>
+      <link>http://arxiv.org/abs/2612.14233v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Abhishek Anand&lt;/p&gt;&lt;p&gt;A common way to build a hard benchmark is to keep only problems a reference model fails. When the model samples its answers, one failure is weak evidence: on four open-weight models and up to 2,400 integer-key math problems, at 4k-8k token budgets where most failures are truncations, the reference model's accuracy on the kept set with fresh attempts, which we call the residual accuracy, is still 15-24% on mixed pools (34% for one model on MATH-500 alone), and four failed attempts leave 4-5% (10%). Filtering below the evaluation token budget raises it: after one failed attempt at 4k tokens, the&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.14233v1</guid>
+      <pubDate>Wed, 09 Dec 2026 03:17:03 +0000</pubDate>
     </item>
     <item>
-      <title>Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing</title>
-      <link>http://arxiv.org/abs/2612.12350v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; He Gao, Baoxiang Huang, Milena Radenkovic, Ge Chen&lt;/p&gt;&lt;p&gt;SAR-to-optical image translation (S2OIT) aims to convert all-weather, day-and-night Synthetic Aperture Radar (SAR) observations into intuitive optical representations. However, this translation is fundamentally challenged by a cross-frequency uncertainty: high spatial frequency responses in SAR images can indicate either sharp boundaries that must be preserved or speckle that should be smoothed, while low spatial frequency responses can represent homogeneous areas or require the generation of fine textures. Existing shared generators or fixed frequency decomposition strategies usually adopt a &lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12350v1</guid>
-      <pubDate>Tue, 08 Dec 2026 02:35:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>CookLab: Benchmarking Multimodal Perception of Evolving Physical and Chemical Processes</title>
-      <link>http://arxiv.org/abs/2612.12352v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Yanbaihui Liu, Zhuorui Jiang, Boyuan Chen&lt;/p&gt;&lt;p&gt;Understanding evolving physical and chemical processes is essential for applications in food manufacturing, biomanufacturing, and materials science. Yet their underlying states are often only partially observable, requiring information from multiple sensory modalities. Existing multimodal benchmarks largely focus on visual, language, and acoustic observations, with limited coverage of olfactory sensing and continuous process evolution&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.12352v1</guid>
-      <pubDate>Tue, 08 Dec 2026 02:38:55 +0000</pubDate>
+      <title>Rolling KV Caches for Efficient Streaming Inference of Time-Series Foundation Models</title>
+      <link>http://arxiv.org/abs/2612.14237v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xiaojian Zhang, Shaoxu Song, Jianmin Wang&lt;/p&gt;&lt;p&gt;Time-series foundation models provide accurate zero-shot forecasts, but streaming inference is expensive because each arrival slides the input by one patch while conventional inference re-encodes the entire window. Append-only language-model KV caching is inapplicable because a slide also evicts the oldest patch and leaves the surviving states stale. We introduce a rolling KV cache that treats cross-window reuse as bounded staleness&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.14237v1</guid>
+      <pubDate>Wed, 09 Dec 2026 03:20:20 +0000</pubDate>
     </item>
   </channel>
 </rss>
