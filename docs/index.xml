@@ -7,97 +7,104 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 11 Dec 2026 02:13:39 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:13:10 +0000</lastBuildDate>
     <item>
-      <title>Identifying Sources of Predictability for Coastal Sea Surface Height using a High-Resolution Climate Model and Probabilistic Machine Learning</title>
-      <link>http://arxiv.org/abs/2612.15754v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Laura Thapa, Marybeth Arcodia, Mu-Ting Chien, Dillon Amaya, Elizabeth A. Barnes&lt;/p&gt;&lt;p&gt;Subseasonal-to-seasonal variability of coastal sea level is forced by internal climate variability and sets the stage for extreme sea level events. We use convolutional neural networks and high resolution climate simulations to predict probability distributions and forecasts of opportunity (FOO) for sea level across the California Current System (CCS) at Week 3. In the north, CCS FOO are concentrated in the summer months and are up to 50% more skillful than all predictions; in the south CCS, FOO occur throughout the calendar year and are marginally more skillful&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15754v1</guid>
-      <pubDate>Wed, 09 Dec 2026 20:17:19 +0000</pubDate>
+      <title>Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa</title>
+      <link>http://arxiv.org/abs/2612.16959v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Abdoul Aziz Bonkoungou, Abdoul Kader Kaboré, Jacques Klein, Tegawendé F. Bissyandé&lt;/p&gt;&lt;p&gt;Early warning of harvest failure is central to famine prevention, but the official subnational yield estimates that anchor food-security monitoring in Sub-Saharan Africa are short, irregular, and noisy, and the agencies that most need forecasts can least afford to build them. Time-series foundation models (TSFMs) promise forecasting without model fitting: a frozen pretrained checkpoint, run on a CPU. We present, to our knowledge, the first zero-shot evaluation of TSFMs on such data: 1,104 maize, sorghum, and millet yield series from 15 countries (HarvestStat-Africa), under a leakage-free rolli&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.16959v1</guid>
+      <pubDate>Thu, 10 Dec 2026 15:44:37 +0000</pubDate>
     </item>
     <item>
-      <title>Longitudinal Prediction-Powered Inference</title>
-      <link>http://arxiv.org/abs/2612.15781v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Kexin Li, Xingran Chen, Zhenke Wu&lt;/p&gt;&lt;p&gt;Machine learning models trained on external data increasingly impute intermittently missing longitudinal outcomes. Treating predictions of unknown quality as observed outcomes can invalidate inference. Existing prediction-based methods, designed to gain precision from predictions while preserving validity, treat visits or subjects as units of analysis: the first ignores within-subject dependence and history-dependent missingness; the second relies on complete trajectories&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15781v1</guid>
-      <pubDate>Wed, 09 Dec 2026 20:55:11 +0000</pubDate>
+      <title>Ensemble Mean vs. Multiple Climates in Earth System Models: A Proof of Concept Based on the El Niño-Southern Oscillation</title>
+      <link>http://arxiv.org/abs/2612.16966v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Dmitry Mukhin, Semyon Safonov&lt;/p&gt;&lt;p&gt;Traditional analysis of Earth System Model (ESM) ensembles relies on a linear decomposition of dynamics into forced and internal components, often using the multi-model mean to project future climate changes. However, this approach overlooks the fundamentally nonlinear nature of the climate system and the hypothesis that models can generate heterogeneous metastable regimes (``multiple climates''). Focusing solely on the ensemble mean obscures the underlying physics and underestimates the amplitude of observed climate changes&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.16966v1</guid>
+      <pubDate>Thu, 10 Dec 2026 15:49:09 +0000</pubDate>
     </item>
     <item>
-      <title>ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost</title>
-      <link>http://arxiv.org/abs/2612.15802v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Chijung Park, Achuth Chandrasekhar, Amir Barati Farimani&lt;/p&gt;&lt;p&gt;Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with predictors and optimizers confined to predefined data and search spaces and their combined reliability under-examined&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15802v1</guid>
-      <pubDate>Wed, 09 Dec 2026 21:22:18 +0000</pubDate>
+      <title>Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation</title>
+      <link>http://arxiv.org/abs/2612.17026v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Sai Yashwant, Siddhartha Jain, Lori Srivastava, Samaroha Chatterjee, Shubham&lt;/p&gt;&lt;p&gt;We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained on 110,483 North American applicant-tracking positives. We append 100,000 synthetic job-resume positives generated by GPT-5-mini (temperature $0$) from sampled ESCO occupation and skill attributes and filtered by six rule-based quality gates, yielding 200,099 training pairs&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17026v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:17:08 +0000</pubDate>
     </item>
     <item>
-      <title>Instance-Dependent Conformal Prediction with Temporal Adaptation for Time-Series Forecasting</title>
-      <link>http://arxiv.org/abs/2612.15806v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gilad Aviv, Yoli Shavit, Jacob Goldberger&lt;/p&gt;&lt;p&gt;Time-series forecasting requires reliable uncertainty estimates for risk-aware decision making. Although conformal prediction provides model-agnostic prediction intervals with finite-sample, distribution-free coverage guarantees under exchangeability, applying it to time-series data is challenging because temporal dependence and nonstationarity generally violate exchangeability. Existing conformal approaches for time series primarily adapt calibration to temporal distribution changes, while the resulting intervals may not adequately reflect the difficulty of individual forecast instances&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15806v1</guid>
-      <pubDate>Wed, 09 Dec 2026 21:26:11 +0000</pubDate>
+      <title>Energy-Guided Functional Flow Matching for Soliton Generation</title>
+      <link>http://arxiv.org/abs/2612.17043v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Alfredo Padilla-Loyola, Nicolás Valenzuela, Álvaro Márquez, Claudio Muñoz&lt;/p&gt;&lt;p&gt;We study energy-guided Functional Flow Matching for generating solutions of the Korteweg--de Vries equation. A Fourier Neural Operator parameterizes a velocity field that transports a Gaussian reference measure toward a distribution of soliton solutions. We consider both complete space--time trajectories and joint initial--final state representations&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17043v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:25:50 +0000</pubDate>
     </item>
     <item>
-      <title>CellDev-LLM: A Multimodal Large Language Model Framework for Predicting Cellular Dynamics during Caenorhabditis elegans Embryogenesis</title>
-      <link>http://arxiv.org/abs/2612.15808v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jingfeng Pan, Manuel Schürch, Guoye Guan&lt;/p&gt;&lt;p&gt;Here we ask whether representations from a pretrained multimodal large language model can predict the behavior of individual cells during Caenorhabditis elegans embryogenesis. Our framework, CellDev-LLM, serializes a short window of a cell's history (cell size, age and reporter-based gene expression assigned by cell identity) as text, optionally adds an image of the cell, extracts frozen embeddings from Gemma 3 4B and trains lightweight predictors on them. Using cell-resolved time-lapse data from one wild-type embryo and five cell-level train-test splits, we evaluated prediction of terminal fa&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15808v1</guid>
-      <pubDate>Wed, 09 Dec 2026 21:28:54 +0000</pubDate>
+      <title>Evidence-Grounded OTC Medication Identification with Compact Models and a Large Language Model</title>
+      <link>http://arxiv.org/abs/2612.17051v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jibin Joseph&lt;/p&gt;&lt;p&gt;An over the counter medicine name may refer to several products with different active ingredients. Identifying the correct formulation therefore requires both matching product details and recognizing when the available evidence is insufficient. This study compares XGBoost, a hybrid Set Transformer with 881,513 trainable parameters, an untuned Gemma 4 31B model, and a deterministic FDA and RxNorm resolver&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17051v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:32:12 +0000</pubDate>
     </item>
     <item>
-      <title>Does machine learning on Raman spectra still need preprocessing? A benchmark from chemometrics to tabular foundation models</title>
-      <link>http://arxiv.org/abs/2612.15816v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mario Koddenbrock, Christoph Lange, Erik Rodner&lt;/p&gt;&lt;p&gt;Raman models now monitor bioreactors, identify bacteria, and screen body fluids for disease, and all of them depend on a preprocessing choice made before training. Most evidence for that choice comes from studies involving few datasets and models. Tabular foundation models (TFMs), which have only recently proven strong on tabular data, have also rarely been tested on Raman spectra&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15816v1</guid>
-      <pubDate>Wed, 09 Dec 2026 21:38:49 +0000</pubDate>
+      <title>From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models</title>
+      <link>http://arxiv.org/abs/2612.17062v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Nihal Gazi&lt;/p&gt;&lt;p&gt;Small Language Models (SLMs) with large word vocabularies spend 50%-94% of parameters on learned embedding and unembedding matrices (V x d), inflating footprints and starving rare tail words. We introduce IsoLM (Isotropic Language Model), replacing free lexical lookup tables with a frozen semantic manifold extracted from a contrastive encoder (google/embeddinggemma-2). Because raw contrastive vectors collapse into a narrow anisotropic cone, naive cosine prediction lags; float32 ZCA whitening with L2 hypersphere normalization, learned logit temperature, a lightweight residual adapter, and an em&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17062v1</guid>
+      <pubDate>Thu, 10 Dec 2026 16:38:07 +0000</pubDate>
     </item>
     <item>
-      <title>A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction</title>
-      <link>http://arxiv.org/abs/2612.15846v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Linda Ungerboeck, Arindam Chowdhury, Massimiliano Lupo Pasini, Prasanna Balaprakash&lt;/p&gt;&lt;p&gt;We present a systematic analysis of fine-tuning strategies for selected graph foundation models (GFMs) in molecular property prediction. Using HydraGNN GFM2024 as the primary controlled model, we compare four adaptation strategies--full fine-tuning, training from scratch, and two frozen-parameter variants--across diverse molecular domains and data regimes. We further conduct targeted validation experiments using the PaiNN-based HydraGNN GFM2026 and MACE-MP-0, including fresh-head adaptation, pretrained-decoder reuse, full fine-tuning, and LoRA&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15846v1</guid>
-      <pubDate>Wed, 09 Dec 2026 22:14:37 +0000</pubDate>
+      <title>Non-unique interpretations of turbulence measurements using dynamics-guided diffusion</title>
+      <link>http://arxiv.org/abs/2612.17101v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Andrew Cleary, Tamer A. Zaki&lt;/p&gt;&lt;p&gt;Data assimilation (DA) seeks to interpret sparse observations of a turbulent flow to estimate all the spatio-temporal scales of motion. However, not all flow structures are observable from limited measurements, so this inverse problem can be ill-posed and may admit non-unique solutions. To identify these unobservable flow structures, we formulate a novel Navier-Stokes-guided generative diffusion model&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17101v1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:00:18 +0000</pubDate>
     </item>
     <item>
-      <title>ChemWind-GNN: A Physics-Informed Graph Neural Network for Joint PM2.5 and O3 Forecasting</title>
-      <link>http://arxiv.org/abs/2612.15849v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Douaa Elagrari, Zineb Bouaziz, Seif Eddine Bouziane&lt;/p&gt;&lt;p&gt;Accurate short-term forecasting of particulate matter (PM2.5) and ground-level ozone (O3) is essential for effective air-quality management, yet PM2.5-O3 dynamics are governed by tightly coupled transport and photochemical processes that most forecasting models leave implicit and unverified. We propose ChemWind-GNN, a physics-guided, chemistry-aware graph neural network (GNN) for joint PM2.5 and O3 forecasting that makes these mechanisms explicit and testable. The framework combines a dynamic wind-directed graph for atmospheric transport, a cross-species attention operator for PM2.5-O3 couplin&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15849v1</guid>
-      <pubDate>Wed, 09 Dec 2026 22:19:22 +0000</pubDate>
+      <title>When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs</title>
+      <link>http://arxiv.org/abs/2612.17121v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ruiqi Liu, Yanlan Kang, William Cheng-Chung Chu&lt;/p&gt;&lt;p&gt;Whether one medical term can stand for another depends on the reading a passage supports. We formalize substitution on a specified reading, distinguish ontological collapse (conflating referents) from qualification erasure (dropping source conditions), and show how one exact link expands reachability in a terminology graph. We audit seven language-model checkpoints on links between the World Health Organization's traditional Chinese medicine terminology and Medical Subject Headings (MeSH)&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17121v1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:09:08 +0000</pubDate>
     </item>
     <item>
-      <title>RoLGaL: Robust Learning for CVR Prediction via Guardrail-Guided Labeling</title>
-      <link>http://arxiv.org/abs/2612.15876v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xiaoli Gao, Qiuping Xu, Amir Roshankar, Rong Jin&lt;/p&gt;&lt;p&gt;Modern ads ranking systems update models daily or hourly to track shifting user behavior. However, continual training exposes CVR prediction to heterogeneous and non-stationary label noise from accidental clicks, delayed attribution, and system artifacts. Such noisy updates can overwrite stable user preference patterns, leading to catastrophic forgetting&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15876v1</guid>
-      <pubDate>Wed, 09 Dec 2026 22:47:24 +0000</pubDate>
+      <title>IsoCal-TTA: Label-Free Online Calibration for Test-Time Adaptation (Student Abstract)</title>
+      <link>http://arxiv.org/abs/2612.17154v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vineet Yadav, Nisarg Trivedi, Vishnu Prasad, Sudipta Roy&lt;/p&gt;&lt;p&gt;Test-time adaptation (TTA) can recover accuracy under distribution shift, but entropy minimization can alter the confidence-correctness relationship, making fixed post-hoc calibration ineffective under confidence drift. We propose IsoCal-TTA, a strictly causal, label-free calibration method that uses an instance-level correctness proxy from prediction consistency under style- and content-perturbed feature variants to supervise an isotonic mapping refit after each batch using preceding unlabeled samples. On CIFAR-10-C (ResNet-18, 15 corruptions, 5 severities, 3 seeds), IsoCal-TTA reduces TENT's&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17154v1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:27:54 +0000</pubDate>
     </item>
     <item>
-      <title>Modeling the salient physics of seismic site response: limits of current idealizations and an alternative prediction paradigm</title>
-      <link>http://arxiv.org/abs/2612.15888v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Brendon A. Bradley, Brady R. Cox, Ellen M. Rathje, Felipe Kuncar, Christopher A. de la Torre&lt;/p&gt;&lt;p&gt;Although conventional site response analysis has proliferated into linear, equivalent-linear, and nonlinear total- and effective-stress methods, implemented across dozens of verified codes, these methods typically share a single wave-propagation idealization, namely horizontally polarized shear (SH) plane waves propagating vertically through a laterally homogeneous, horizontally layered medium (SH1D). Two decades of downhole array validation indicate that, at small-to-moderate strains, the resulting predictive biases are largely insensitive to constitutive model sophistication. It is argued th&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.15888v1</guid>
-      <pubDate>Wed, 09 Dec 2026 23:04:18 +0000</pubDate>
+      <title>An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting</title>
+      <link>http://arxiv.org/abs/2612.17169v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Muyan Anna Li, Manikandan Ravikiran, Aditi Gautam&lt;/p&gt;&lt;p&gt;Auditing a multivariate forecaster requires distinguishing target-specific forecast influence, latent localization, and latent coupling. We present a post-hoc framework that separates these questions. Forecast Jacobian and forecast Shapley rank auxiliary channels at each forecast horizon while keeping the target observed&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17169v1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:35:18 +0000</pubDate>
     </item>
     <item>
-      <title>Physiological Parameter Recovery from Few-Qubit Quantum Encodings of Biosignals</title>
-      <link>http://arxiv.org/abs/2612.16002v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Deepak Bolleddu, Yan Li, Prabal Datta Barua, Edward J. Ciaccio, U Rajendra Acharya&lt;/p&gt;&lt;p&gt;Quantum machine learning models for biosignals encode signal descriptors into a few qubits, but it is unclear how accurately physiological parameters can be recovered after this step. We compared five quantum encoders across voice, electrocardiography (ECG), photoplethysmography (PPG) and electroencephalography (EEG). Synthetic signals with 33 known generating parameters enabled recovery assessment&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.16002v1</guid>
-      <pubDate>Thu, 10 Dec 2026 02:14:31 +0000</pubDate>
+      <title>Cauchy-Riemann Regularization for Extrapolation and Structured Representations</title>
+      <link>http://arxiv.org/abs/2612.17177v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Marina Barannikov&lt;/p&gt;&lt;p&gt;Out-of-support extrapolation and controllable representation learning are usually treated as separate problems. Both require models to capture the constraints underlying the training distribution rather than only fit its observed support. Existing methods use smoothness, sparsity, orthogonality, or distribution-specific penalties, but their connection to the geometry of the distribution and the learned function class is often indirect&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17177v1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:41:29 +0000</pubDate>
     </item>
     <item>
-      <title>DReS: Balancing Dominant and Residual Spectral Supervision for Time-Series Forecasting</title>
-      <link>http://arxiv.org/abs/2612.16007v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Meng Zhaotong, Wang Enshuang, Peng Furong, Lu Xuan&lt;/p&gt;&lt;p&gt;Accurate time-series forecasting is critical in decision-making domains that rely on high-quality predictions for long-term planning. For real sequences, the frequency spectrum often reveals a common structural imbalance: a few high-energy frequencies often capture major trends and periodic structures, while the remaining frequencies may contain weaker local variations and fine-grained predictive cues. Existing deep forecasting models, however, are still predominantly trained with point-wise losses such as Mean Squared Error (MSE), which offer no mechanism to distinguish frequencies and suffer&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.16007v1</guid>
-      <pubDate>Thu, 10 Dec 2026 02:19:20 +0000</pubDate>
+      <title>Calibrated on Average, Biased for the Class: Peer-Informed Recalibration of Knowledge-Tracing Forecasts</title>
+      <link>http://arxiv.org/abs/2612.17188v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Diaoxuan, He, Enqi Dai, Zeyu Lei&lt;/p&gt;&lt;p&gt;Knowledge-tracing models are called calibrated when their forecasts match outcomes over all responses pooled. We show that this hides errors that classmates share. For six model families on two platforms, forecasts that are calibrated in the pool are too high for some classes and too low for others: for a class working on one assignment in ASSISTments 2012-13, the forecast and the observed percent correct differ by 8.0-12.5 points where chance explains 6.5-7.2&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17188v1</guid>
+      <pubDate>Thu, 10 Dec 2026 17:46:25 +0000</pubDate>
     </item>
     <item>
-      <title>What Is a Domain Theory Worth? Data Efficiency of Rule-Compiled Networks Trained by Abductive Local Credit</title>
-      <link>http://arxiv.org/abs/2612.16069v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Diego Armando Resendez Prado&lt;/p&gt;&lt;p&gt;Many problems come with expert rules but few labelled examples. We ask what such rules are worth to a neural network, measured in data, parameters and computation. Rules written as AND/OR/m-of-n theories are compiled into a network whose units carry a learned certainty and a possibly non-monotone verdict&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.16069v1</guid>
-      <pubDate>Thu, 10 Dec 2026 03:56:45 +0000</pubDate>
+      <title>A reliable AI-powered Kaplan-Meier estimator</title>
+      <link>http://arxiv.org/abs/2612.17321v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Rebecca Farina, Allen Goodman, Nikita Makarov, Clara Fannjiang&lt;/p&gt;&lt;p&gt;A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, who are not in the trial and whose outcomes are unknown. We describe a nonparametric estimator for the population survival function, the AI-powered Kaplan-Meier estimator, that combines the trial data&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17321v1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:58:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Learning Electron Densities for Quantum-Informed Modeling of Biological Systems</title>
+      <link>http://arxiv.org/abs/2612.17340v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas, Franco Pellegrini, Debojyoti Das, Ishan Nadkarni, Mario Geiger, Mohammad Ghazi-Vakili&lt;/p&gt;&lt;p&gt;All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and generalize to large systems remains largely unexplored&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.17340v1</guid>
+      <pubDate>Thu, 10 Dec 2026 18:59:51 +0000</pubDate>
     </item>
   </channel>
 </rss>
