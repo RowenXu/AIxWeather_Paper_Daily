@@ -7,83 +7,97 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:12:36 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:10:25 +0000</lastBuildDate>
     <item>
-      <title>Towards Pretraining and Scaling Pure Boolean Language Models</title>
-      <link>http://arxiv.org/abs/2612.25444v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Huzi Cheng, Jiachen Zhao&lt;/p&gt;&lt;p&gt;Language models normally store real-valued weight matrices in every layer and update them by gradient descent. Training a Boolean logic circuit instead requires choosing the input wires and truth table of each gate while earlier layers are also changing. We ask whether next-token prediction can guide these discrete choices directly, without keeping a floating-point copy of the gate parameters&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25444v1</guid>
-      <pubDate>Tue, 15 Dec 2026 20:25:35 +0000</pubDate>
+      <title>Sampling a Language Model by Perturbing Its Weights</title>
+      <link>http://arxiv.org/abs/2612.27227v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, Leshem Choshen, Gopala Anumanchipalli, Chun-Liang Li&lt;/p&gt;&lt;p&gt;Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27227v1</guid>
+      <pubDate>Wed, 16 Dec 2026 18:59:34 +0000</pubDate>
     </item>
     <item>
-      <title>Geometry-Conditioned Post-Training: Teaching Diffusion Priors to Use Exact Measurement Geometry in Inverse Problems</title>
-      <link>http://arxiv.org/abs/2612.25473v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xin Zhao, Nico Scherf, Robert Trampel, Kerrin J. Pine, Nikolaus Weiskopf&lt;/p&gt;&lt;p&gt;Pretrained diffusion models provide powerful image priors for inverse problems, but training-free methods often require expensive sampling for each new observation. Exact Posterior Score (EPS) offers an alternative: it reformulates linear inverse problems with Gaussian measurement noise as a denoising task with an exact training target, enabling a pretrained diffusion model to be post-trained and reused across operators. However, an exact learning objective alone does not guarantee efficient adaptation&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25473v1</guid>
-      <pubDate>Tue, 15 Dec 2026 20:56:10 +0000</pubDate>
+      <title>Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems</title>
+      <link>http://arxiv.org/abs/2612.27407v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Himanshu Singh&lt;/p&gt;&lt;p&gt;We study how kernel representation geometry shapes finite-time behavior in the Koopman surrogates of neural dynamical systems. Although data-driven algorithms to reconstruct such transfer operators, in particular, Koopman operators, are common, their issue of producing correlation-based transient amplification remains largely unexplored. This phenomenon is due to the kernel-induced representation geometry on the Koopman operator from the corresponding reproducing kernel Hilbert space (RKHS) and is not apparent from the spectrum alone&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27407v1</guid>
+      <pubDate>Wed, 16 Dec 2026 19:06:17 +0000</pubDate>
     </item>
     <item>
-      <title>Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics</title>
-      <link>http://arxiv.org/abs/2612.25545v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Peter D. Sharpe, Sanjay Choudhry&lt;/p&gt;&lt;p&gt;Language models have well-known scaling laws, popularized as "Chinchilla-optimal scaling": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25545v1</guid>
-      <pubDate>Tue, 15 Dec 2026 22:00:04 +0000</pubDate>
+      <title>Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction</title>
+      <link>http://arxiv.org/abs/2612.27409v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zijian Xu, Hongyu Chen, Qi Xu, Piyush Vilas Chaudhari, Mei Liu&lt;/p&gt;&lt;p&gt;Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high quality, patient-specific context that improves clinical prediction. Using MIMIC-IV v2.2, we evaluated prolonged hospital length of stay of seven days or longer (LongLOS) and intensive care unit transfer after a 24-hour observation window (ICUTransfer)&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27409v1</guid>
+      <pubDate>Wed, 16 Dec 2026 19:06:51 +0000</pubDate>
     </item>
     <item>
-      <title>Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment</title>
-      <link>http://arxiv.org/abs/2612.25563v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Markus Hisch, Yi Ren, Yarin Gal, Lin Li&lt;/p&gt;&lt;p&gt;The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25563v1</guid>
-      <pubDate>Tue, 15 Dec 2026 22:17:14 +0000</pubDate>
+      <title>First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets</title>
+      <link>http://arxiv.org/abs/2612.27503v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Roger Hart&lt;/p&gt;&lt;p&gt;Terrestrial exoplanets are exciting cases of geophysical modeling, primarily for their aspects of being fringe cases and for habitability. A rocky planet's ability to hold the stellar wind away from its atmosphere depends partly on the size of its metallic core. Assuming an active dynamo, I tested how core size affects whether a rocky planet's magnetic field holds the stellar wind outside its atmosphere&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27503v1</guid>
+      <pubDate>Wed, 16 Dec 2026 20:31:49 +0000</pubDate>
     </item>
     <item>
-      <title>Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models</title>
-      <link>http://arxiv.org/abs/2612.25599v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Siqi Zhu, Zhanyang Jin, Suozhi Huang, Jiaxuan You&lt;/p&gt;&lt;p&gt;Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25599v1</guid>
-      <pubDate>Tue, 15 Dec 2026 23:06:26 +0000</pubDate>
+      <title>Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2</title>
+      <link>http://arxiv.org/abs/2612.27511v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; James P. C. Duncan, Troy Arcomano, Spencer K. Clark, Elynn Wu, Brian Henn, Anna Kwa, Jeremy McGibbon, W. Andre Perkins&lt;/p&gt;&lt;p&gt;Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27511v1</guid>
+      <pubDate>Wed, 16 Dec 2026 20:41:08 +0000</pubDate>
     </item>
     <item>
-      <title>Model Specializer: An Agentic System to Democratize LLM Fine-Tuning</title>
-      <link>http://arxiv.org/abs/2612.25603v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Chufan Gao, Timo Kohlberger, Tiffany Chen, Maddie Traverse, Fayaz Jamil, Liron Yatziv, Dave Steiner, Mike Schaekermann&lt;/p&gt;&lt;p&gt;Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25603v1</guid>
-      <pubDate>Tue, 15 Dec 2026 23:12:35 +0000</pubDate>
+      <title>ULoC: A Sparse Foundation Model for the Unified Ladder of Causation</title>
+      <link>http://arxiv.org/abs/2612.27545v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Max Pagels&lt;/p&gt;&lt;p&gt;Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).   We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational an&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27545v1</guid>
+      <pubDate>Wed, 16 Dec 2026 21:20:47 +0000</pubDate>
     </item>
     <item>
-      <title>Frozen RNA Foundation Models Already Generalize: On-Policy Iterative Refinement with Vizsla</title>
-      <link>http://arxiv.org/abs/2612.25654v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Qunbo Zhou&lt;/p&gt;&lt;p&gt;RNA foundation models predict secondary structure accurately within familiar families but often generalize poorly to new ones. Here, we show that a decoder can recover transferable folding patterns from these models without updating their weights. Our method, Vizsla, combines intermediate layers of frozen RNA foundation models with thermodynamic pairing probabilities to predict a two-dimensional map of base pairs&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25654v1</guid>
-      <pubDate>Wed, 16 Dec 2026 00:02:34 +0000</pubDate>
+      <title>FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving</title>
+      <link>http://arxiv.org/abs/2612.27577v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mona Mirzaie, Julie Stephany Berrio-Perez, Bodo Rosenhahn&lt;/p&gt;&lt;p&gt;Despite rapid progress in end-to-end autonomous driving, two questions often remain open for learned driving policies that map camera images directly to actions: what they attend to, and whether they anticipate the motion of other road users. We present FlowGuide, to the best of our knowledge the first monocular end-to-end driving model to guide attention and anticipate hazards with predicted future optical flow, without LiDAR, multi-camera setups or language models. Unlike prior methods that consume observed flow as an input or auxiliary task, FlowGuide forecasts multi-scale future flow and t&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27577v1</guid>
+      <pubDate>Wed, 16 Dec 2026 21:58:00 +0000</pubDate>
     </item>
     <item>
-      <title>RoboQuiz 1.0: Towards General Physical Agents</title>
-      <link>http://arxiv.org/abs/2612.25717v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xiaobao Wei, Weimin Ouyang, Bohua Zhang, Hao Jiang, Jixian Wu, Ziyi Wang, Zhimo Song, Yang Ding&lt;/p&gt;&lt;p&gt;A general physical agent must understand a goal, anticipate the consequences of its actions, and adapt as it acts. RoboQuiz 1.0 evaluates these abilities across four tracks: embodied agency, physical foresight, simulation deployment, and real-world deployment. The simulation tracks share task goals and cases across visual, semantic, and behavioral shifts, as well as failure recovery, while the hardware track uses independent physical trials&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25717v1</guid>
-      <pubDate>Wed, 16 Dec 2026 01:23:12 +0000</pubDate>
+      <title>From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction</title>
+      <link>http://arxiv.org/abs/2612.27610v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Rongchao Dong, Yiming Sun, Chonghao Qiu, Shuo Chen, Youmi Oh, Licheng Liu, Yiqun Xie, Xiaowei Jia&lt;/p&gt;&lt;p&gt;Methane ($\mathrm{CH}_4$) uptake is a major component of the natural methane cycle, yet remains highly uncertain due to complex biogeochemical controls and heterogeneous data sources. Process-based models provide spatially complete but coarse-grained simulations, which can be biased by simplifying biogeochemical assumptions and spatially averaged inputs. In contrast, square-meter-scale chamber measurements directly observe methane uptake, but are sparse and irregularly distributed worldwide&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27610v1</guid>
+      <pubDate>Wed, 16 Dec 2026 22:36:38 +0000</pubDate>
     </item>
     <item>
-      <title>RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction</title>
-      <link>http://arxiv.org/abs/2612.25746v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Minxing Wang, Pavel Braslavski, Dmitry I. Ignatov&lt;/p&gt;&lt;p&gt;Event-structured dynamic interactions--focal interactions repeatedly perturbed by external events--pose a system problem: represent the perturbation, deploy cheaply, and decide when another observation is worth its wait. We present RAAP, evaluated on Apex Legends Global Series battle-royale fight prediction: an open setting with directional third-party intervention and informative censoring. Stage I introduces R2e, an event-aware log-odds correction on the focal bilateral predictor that adds about +0.014 AUC on HGB, where static third-party features are not established&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25746v1</guid>
-      <pubDate>Wed, 16 Dec 2026 02:04:48 +0000</pubDate>
+      <title>NuXS: Efficient Execution of Adaptive-Compute MoEs</title>
+      <link>http://arxiv.org/abs/2612.27681v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Philipp Guevorguian, Armen Aghajanyan, Akshat Shrivastava&lt;/p&gt;&lt;p&gt;Mixture-of-experts (MoE) transformers scale model capacity without a proportional increase in active parameters. Standard top-K routing assigns K experts to every token, but growing evidence favors adaptive routing, which allocates computation according to the input. With adaptive routing, wall-time savings lag even further behind FLOP reductions than in standard MoEs&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27681v1</guid>
+      <pubDate>Thu, 17 Dec 2026 00:25:08 +0000</pubDate>
     </item>
     <item>
-      <title>Emergent Effective Physics Inside Frozen Neural World Models</title>
-      <link>http://arxiv.org/abs/2612.25794v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Teng Cao, Yu Deng, Kristian Kersting&lt;/p&gt;&lt;p&gt;If an AI scientist lived inside a frozen world model, what physics would it discover---and could it tell when the simulator was lying? Across five recurrent, Transformer, and diffusion paradigms, we pair an exact Bayesian laboratory with blind scientists. We show that a world model's engineering choices silently become the laws of physics inside its simulated universe. First, finite memory sets a sharp precision floor, while stateless sliding windows carry evicted history through generated pixels---decoupling what is retained from what is usefully forecast&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25794v1</guid>
-      <pubDate>Wed, 16 Dec 2026 02:58:32 +0000</pubDate>
+      <title>Structured Brain-to-Image Decoding via Manifold Alignment</title>
+      <link>http://arxiv.org/abs/2612.27718v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zhiqi Lin, Yanning Wu, Wei Chen, Delu Zeng, Qibin Zhao, Min Chen, Jonathan M. Garibaldi&lt;/p&gt;&lt;p&gt;Decoding visual information from human brain activity into images remains a challenging problem. Existing deep learning approaches often rely on end-to-end regression, which lacks a formalization of the structural assumptions underlying effective decoding. To bridge this gap, this paper presents a structured mathematical formulation of brain-to-image reconstruction based on structured mappings between representation spaces&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27718v1</guid>
+      <pubDate>Thu, 17 Dec 2026 01:19:19 +0000</pubDate>
     </item>
     <item>
-      <title>Site-specific seismic ground-motion prediction at Kashiwazaki-Kariwa using transfer-learned Fourier neural operators</title>
-      <link>http://arxiv.org/abs/2612.25808v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mouad Bakhkhakh, Filippo Gatti, Michail Korres, Vinicius Alves Fernandes, Irmela Zentner, Fernando Lopez-Caballero, Didier Clouteau&lt;/p&gt;&lt;p&gt;Accurate prediction of earthquake ground motion in complex geology is required for the seismic safety assessment of nuclear facilities. Three-dimensional physics-based simulations provide high-fidelity outputs, but their cost limits the ensembles needed for uncertainty quantification. This work uses a multiple-input Fourier neural operator as a surrogate for three-component free-surface velocity at the Kashiwazaki-Kariwa Nuclear Power Plant, Japan&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.25808v1</guid>
-      <pubDate>Wed, 16 Dec 2026 03:11:52 +0000</pubDate>
+      <title>The Jacobian Energy Deficit in Generative Modeling</title>
+      <link>http://arxiv.org/abs/2612.27729v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Konpat Preechakul, Jorge Diaz Chao, Donghoon Ahn, Runqian Wang, A. Sophia Koepke, Nicolas Dufour, Alexei A. Efros&lt;/p&gt;&lt;p&gt;Why are noise-to-image generative models hard to train? Why do the best ones need many sampling steps? Why does guidance help so much? We argue that these questions are connected through a single quantity, the Jacobian Energy (JE), which measures how much the noise-to-image map stretches. For a given noise, JE indicates how typical (close to the training set) the resulting image will be. Measured across many noises, a model's JE tracks how good the model is&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27729v1</guid>
+      <pubDate>Thu, 17 Dec 2026 01:25:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance</title>
+      <link>http://arxiv.org/abs/2612.27768v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zihao Luo, Zhonghou Xu, Conrad Zorn, Emily M. Lane, Jingfeng Zhang&lt;/p&gt;&lt;p&gt;Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting flood maps onto a fine grid. To address the ill-posedness of the refinement, flood map downscaling should be formulated as a guided super-resolution problem, with the fine-grid topography as the guidance&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27768v1</guid>
+      <pubDate>Thu, 17 Dec 2026 02:20:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Natural Gradient Bayesian Filtering with Mixture of Gaussian Representation</title>
+      <link>http://arxiv.org/abs/2612.27791v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Wenhan Cao, Haoning Wang, Zeju Sun, Liping Zhang, Stephen Shing-Toung Yau, Shengbo Eben Li&lt;/p&gt;&lt;p&gt;In nonlinear Bayesian filtering, a finite mixture of Gaussians (MOG) can represent complex multimodal posteriors while retaining tractable Gaussian computations within each component. The natural gradient Gaussian approximation (NANO) filter offers an effective approach to nonlinear state estimation by directly optimizing the posterior mean and covariance over the single-Gaussian family. Extending this optimization framework to MOGs, however, poses two fundamental challenges&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.27791v1</guid>
+      <pubDate>Thu, 17 Dec 2026 02:54:13 +0000</pubDate>
     </item>
   </channel>
 </rss>
