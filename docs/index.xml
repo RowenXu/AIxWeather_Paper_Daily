@@ -7,97 +7,83 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:10:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:09:21 +0000</lastBuildDate>
     <item>
-      <title>Sampling a Language Model by Perturbing Its Weights</title>
-      <link>http://arxiv.org/abs/2612.27227v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Akshat Gupta, Alexander Lu, Janice May Lin, Marquita Ellis, Leshem Choshen, Gopala Anumanchipalli, Chun-Liang Li&lt;/p&gt;&lt;p&gt;Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27227v1</guid>
-      <pubDate>Wed, 16 Dec 2026 18:59:34 +0000</pubDate>
+      <title>Stability of deep test-time-training memories: divergence and silent collapse</title>
+      <link>http://arxiv.org/abs/2612.29065v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Joseph Léger, Amaury Planquart, Lai Xing Ng, Joo Hwee Lim, Christophe Jouffrais, Benoit R Cottereau, Qianli Xu&lt;/p&gt;&lt;p&gt;Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed cost, regardless of the context length&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29065v1</guid>
+      <pubDate>Thu, 17 Dec 2026 16:22:51 +0000</pubDate>
     </item>
     <item>
-      <title>Kernelized Koopman Representation Geometry Governs Transient Amplification in Neural Dynamical Systems</title>
-      <link>http://arxiv.org/abs/2612.27407v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Himanshu Singh&lt;/p&gt;&lt;p&gt;We study how kernel representation geometry shapes finite-time behavior in the Koopman surrogates of neural dynamical systems. Although data-driven algorithms to reconstruct such transfer operators, in particular, Koopman operators, are common, their issue of producing correlation-based transient amplification remains largely unexplored. This phenomenon is due to the kernel-induced representation geometry on the Koopman operator from the corresponding reproducing kernel Hilbert space (RKHS) and is not apparent from the spectrum alone&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27407v1</guid>
-      <pubDate>Wed, 16 Dec 2026 19:06:17 +0000</pubDate>
+      <title>Juno: a Volumetric Foundation Model for Breast MRI</title>
+      <link>http://arxiv.org/abs/2612.29117v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Vivien van Veldhuizen, Tim Veenboer, Eric Marcus, George Yiasemis, Luuk Balkenende, Ritse M. Mann, Jonas Teuwen, Kevin B. W. Groot Lipman&lt;/p&gt;&lt;p&gt;Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology broadly and include little or no breast MRI. No benchmark exists for evaluating such models on breast MRI tasks&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29117v1</guid>
+      <pubDate>Thu, 17 Dec 2026 16:48:03 +0000</pubDate>
     </item>
     <item>
-      <title>Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction</title>
-      <link>http://arxiv.org/abs/2612.27409v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zijian Xu, Hongyu Chen, Qi Xu, Piyush Vilas Chaudhari, Mei Liu&lt;/p&gt;&lt;p&gt;Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high quality, patient-specific context that improves clinical prediction. Using MIMIC-IV v2.2, we evaluated prolonged hospital length of stay of seven days or longer (LongLOS) and intensive care unit transfer after a 24-hour observation window (ICUTransfer)&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27409v1</guid>
-      <pubDate>Wed, 16 Dec 2026 19:06:51 +0000</pubDate>
+      <title>AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction</title>
+      <link>http://arxiv.org/abs/2612.29152v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zirui Zhang, Litao Liu, Zilin Yuan, Jingjin Yu, Lijun Yu, Chengzhi Mao&lt;/p&gt;&lt;p&gt;Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a framework for next-vector prediction in autoregressive foundation models&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29152v1</guid>
+      <pubDate>Thu, 17 Dec 2026 17:05:22 +0000</pubDate>
     </item>
     <item>
-      <title>First-Order Geophysical Modeling of Core Size, Mantle Lithology, and Magnetospheric Shielding for Selected Rocky Exoplanets</title>
-      <link>http://arxiv.org/abs/2612.27503v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Roger Hart&lt;/p&gt;&lt;p&gt;Terrestrial exoplanets are exciting cases of geophysical modeling, primarily for their aspects of being fringe cases and for habitability. A rocky planet's ability to hold the stellar wind away from its atmosphere depends partly on the size of its metallic core. Assuming an active dynamo, I tested how core size affects whether a rocky planet's magnetic field holds the stellar wind outside its atmosphere&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27503v1</guid>
-      <pubDate>Wed, 16 Dec 2026 20:31:49 +0000</pubDate>
+      <title>RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments</title>
+      <link>http://arxiv.org/abs/2612.29176v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; David Durst, Yuguang Yue, Alex Ustimenko, Thomas Lane, Bo Deng, John Wu, Daniel Zhang, Anson Chen&lt;/p&gt;&lt;p&gt;The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an agent must play competently and in a manner that resembles human play. Despite recent advances in generalist game-playing agents, their evaluation has focused almost exclusively on competency&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29176v1</guid>
+      <pubDate>Thu, 17 Dec 2026 17:15:56 +0000</pubDate>
     </item>
     <item>
-      <title>Toward CMIP-ready Global Coupled Climate Model Emulation with SamudrACE2</title>
-      <link>http://arxiv.org/abs/2612.27511v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; James P. C. Duncan, Troy Arcomano, Spencer K. Clark, Elynn Wu, Brian Henn, Anna Kwa, Jeremy McGibbon, W. Andre Perkins&lt;/p&gt;&lt;p&gt;Autoregressive machine learning global climate model emulators can run large ensemble simulations on consumer grade hardware at a small fraction of the time and energy required by traditional models. We present SamudrACE2, a second generation coupled global climate model emulator trained on simulation outputs from NOAA Geophysical Fluid Dynamics Laboratory's CM4.0. SamudrACE2 can produce realistic trajectories under both pre-industrial control and 1%-increasing CO2 forcing scenarios and generalizes to periods of low and high CO2 concentrations that were held-out from its training set&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27511v1</guid>
-      <pubDate>Wed, 16 Dec 2026 20:41:08 +0000</pubDate>
+      <title>DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network</title>
+      <link>http://arxiv.org/abs/2612.29191v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jai Bardhan, Elizaveta Isianova, Josef Sivic, Vladimir Petrik&lt;/p&gt;&lt;p&gt;Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of candidates. We show that one network can be both a feature-space world model, for planning, and a video world model, for generation&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29191v1</guid>
+      <pubDate>Thu, 17 Dec 2026 17:21:22 +0000</pubDate>
     </item>
     <item>
-      <title>ULoC: A Sparse Foundation Model for the Unified Ladder of Causation</title>
-      <link>http://arxiv.org/abs/2612.27545v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Max Pagels&lt;/p&gt;&lt;p&gt;Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we intervene by changing the value of a variable (intervention), and what would have happened to an individual had some different set of choices been taken (counterfactuals).   We present ULoC (Unified Ladder of Causation), a prior-data fitted network trained on synthetic structural causal models and public datasets. ULoC supports causal graph discovery, observational prediction, interventions, fusion of observational an&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27545v1</guid>
-      <pubDate>Wed, 16 Dec 2026 21:20:47 +0000</pubDate>
+      <title>EpiSTAGE-Net: An Epidemic Spatial-Temporal Age-Aware Graph Network for Direct Multi-Horizon Forecasting</title>
+      <link>http://arxiv.org/abs/2612.29196v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Samra Sana&lt;/p&gt;&lt;p&gt;Reliable short-term epidemic forecasting requires models that capture temporal disease dynamics while accounting for heterogeneity across population groups and geographical settings. We propose EpiSTAGE-Net, an Epidemic Spatial-Temporal Age-aware Graph Network for direct multi-horizon forecasting of age-specific COVID-19 notification rates across European countries. EpiSTAGE-Net represents six epidemiological age groups as graph nodes and employs graph-based message passing to learn dependencies among their epidemic trajectories&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29196v1</guid>
+      <pubDate>Thu, 17 Dec 2026 17:24:25 +0000</pubDate>
     </item>
     <item>
-      <title>FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving</title>
-      <link>http://arxiv.org/abs/2612.27577v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Mona Mirzaie, Julie Stephany Berrio-Perez, Bodo Rosenhahn&lt;/p&gt;&lt;p&gt;Despite rapid progress in end-to-end autonomous driving, two questions often remain open for learned driving policies that map camera images directly to actions: what they attend to, and whether they anticipate the motion of other road users. We present FlowGuide, to the best of our knowledge the first monocular end-to-end driving model to guide attention and anticipate hazards with predicted future optical flow, without LiDAR, multi-camera setups or language models. Unlike prior methods that consume observed flow as an input or auxiliary task, FlowGuide forecasts multi-scale future flow and t&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27577v1</guid>
-      <pubDate>Wed, 16 Dec 2026 21:58:00 +0000</pubDate>
+      <title>Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models</title>
+      <link>http://arxiv.org/abs/2612.29242v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Shovon Paul, Xiali Hei&lt;/p&gt;&lt;p&gt;A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can nevertheless reveal these choices&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29242v1</guid>
+      <pubDate>Thu, 17 Dec 2026 17:46:41 +0000</pubDate>
     </item>
     <item>
-      <title>From Coarse Grids to Sparse Chambers: Simulation-Observation Integrated Learning for Global Methane Uptake Prediction</title>
-      <link>http://arxiv.org/abs/2612.27610v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Rongchao Dong, Yiming Sun, Chonghao Qiu, Shuo Chen, Youmi Oh, Licheng Liu, Yiqun Xie, Xiaowei Jia&lt;/p&gt;&lt;p&gt;Methane ($\mathrm{CH}_4$) uptake is a major component of the natural methane cycle, yet remains highly uncertain due to complex biogeochemical controls and heterogeneous data sources. Process-based models provide spatially complete but coarse-grained simulations, which can be biased by simplifying biogeochemical assumptions and spatially averaged inputs. In contrast, square-meter-scale chamber measurements directly observe methane uptake, but are sparse and irregularly distributed worldwide&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27610v1</guid>
-      <pubDate>Wed, 16 Dec 2026 22:36:38 +0000</pubDate>
+      <title>Comparing approaches to screening for cognitive impairment during sleep studies in the George B. Moody PhysioNet Challenge 2026</title>
+      <link>http://arxiv.org/abs/2612.29308v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Xavier A Velez, Audrey Weigle, Qichen Li, Zuzana Koscova, Haoqi Sun, Shenghan Wen, Umakanth Katwa, Robert Thomas&lt;/p&gt;&lt;p&gt;Sleep disturbances are associated with early neurodegeneration, and polysomnography (PSG) captures electrocortical, motor, autonomic, and respiratory physiology that may contain biomarkers of cognitive decline. The George B. Moody PhysioNet Challenge 2026 asked teams to predict mild cognitive impairment, Alzheimer's disease, or dementia one to six years after a clinical PSG&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29308v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:15:51 +0000</pubDate>
     </item>
     <item>
-      <title>NuXS: Efficient Execution of Adaptive-Compute MoEs</title>
-      <link>http://arxiv.org/abs/2612.27681v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Philipp Guevorguian, Armen Aghajanyan, Akshat Shrivastava&lt;/p&gt;&lt;p&gt;Mixture-of-experts (MoE) transformers scale model capacity without a proportional increase in active parameters. Standard top-K routing assigns K experts to every token, but growing evidence favors adaptive routing, which allocates computation according to the input. With adaptive routing, wall-time savings lag even further behind FLOP reductions than in standard MoEs&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27681v1</guid>
-      <pubDate>Thu, 17 Dec 2026 00:25:08 +0000</pubDate>
+      <title>Coherence of AMOC resilience across a model hierarchy</title>
+      <link>http://arxiv.org/abs/2612.29312v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Andreas Morr, Reyk Börner, Sjoerd Terpstra, Christian Kuehn&lt;/p&gt;&lt;p&gt;The Atlantic Meridional Overturning Circulation (AMOC) is a critical component of the global climate system, and its potential collapse one of the most consequential climate tipping events. Quantifying AMOC resilience, that is, its capacity to maintain the active circulation state under external perturbations, is therefore of high scientific and societal importance. Resilience is a multifaceted concept, encompassing many notions of system response&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29312v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:19:12 +0000</pubDate>
     </item>
     <item>
-      <title>Structured Brain-to-Image Decoding via Manifold Alignment</title>
-      <link>http://arxiv.org/abs/2612.27718v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zhiqi Lin, Yanning Wu, Wei Chen, Delu Zeng, Qibin Zhao, Min Chen, Jonathan M. Garibaldi&lt;/p&gt;&lt;p&gt;Decoding visual information from human brain activity into images remains a challenging problem. Existing deep learning approaches often rely on end-to-end regression, which lacks a formalization of the structural assumptions underlying effective decoding. To bridge this gap, this paper presents a structured mathematical formulation of brain-to-image reconstruction based on structured mappings between representation spaces&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27718v1</guid>
-      <pubDate>Thu, 17 Dec 2026 01:19:19 +0000</pubDate>
+      <title>CloudWeaver: Generative 3D Cloud Reconstruction from a Single Satellite Image</title>
+      <link>http://arxiv.org/abs/2612.29328v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Paul Borne Pons, Kara D. Lamb, Mikolaj Czerkawski, Odran Sourdeval, Loic Landrieu&lt;/p&gt;&lt;p&gt;Understanding clouds and their radiative effects requires knowing their three-dimensional structure, which remains largely unobserved. Passive satellite imagers provide abundant top-view images, while radar and LiDAR sensors reveal cloud properties only along a 1-pixel wide 2D vertical curtain. Reconstructing dense 3D cloud fields from a single top-view image is under-constrained, leading deterministic models to produce overly smooth, unrealistic predictions&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29328v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:27:29 +0000</pubDate>
     </item>
     <item>
-      <title>The Jacobian Energy Deficit in Generative Modeling</title>
-      <link>http://arxiv.org/abs/2612.27729v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Konpat Preechakul, Jorge Diaz Chao, Donghoon Ahn, Runqian Wang, A. Sophia Koepke, Nicolas Dufour, Alexei A. Efros&lt;/p&gt;&lt;p&gt;Why are noise-to-image generative models hard to train? Why do the best ones need many sampling steps? Why does guidance help so much? We argue that these questions are connected through a single quantity, the Jacobian Energy (JE), which measures how much the noise-to-image map stretches. For a given noise, JE indicates how typical (close to the training set) the resulting image will be. Measured across many noises, a model's JE tracks how good the model is&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27729v1</guid>
-      <pubDate>Thu, 17 Dec 2026 01:25:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>What Does Topography Tell a Flood Map Downscaling Model? An Empirical Study of Topographic Guidance</title>
-      <link>http://arxiv.org/abs/2612.27768v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zihao Luo, Zhonghou Xu, Conrad Zorn, Emily M. Lane, Jingfeng Zhang&lt;/p&gt;&lt;p&gt;Simulating accurate, high-resolution flood maps with hydrodynamic models on fine grids is computationally expensive and time-consuming for large catchments. A cheaper and faster alternative is to simulate the flood on a coarse grid and then apply flood map downscaling, which refines the resulting flood maps onto a fine grid. To address the ill-posedness of the refinement, flood map downscaling should be formulated as a guided super-resolution problem, with the fine-grid topography as the guidance&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27768v1</guid>
-      <pubDate>Thu, 17 Dec 2026 02:20:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Natural Gradient Bayesian Filtering with Mixture of Gaussian Representation</title>
-      <link>http://arxiv.org/abs/2612.27791v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Wenhan Cao, Haoning Wang, Zeju Sun, Liping Zhang, Stephen Shing-Toung Yau, Shengbo Eben Li&lt;/p&gt;&lt;p&gt;In nonlinear Bayesian filtering, a finite mixture of Gaussians (MOG) can represent complex multimodal posteriors while retaining tractable Gaussian computations within each component. The natural gradient Gaussian approximation (NANO) filter offers an effective approach to nonlinear state estimation by directly optimizing the posterior mean and covariance over the single-Gaussian family. Extending this optimization framework to MOGs, however, poses two fundamental challenges&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.27791v1</guid>
-      <pubDate>Thu, 17 Dec 2026 02:54:13 +0000</pubDate>
+      <title>Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring</title>
+      <link>http://arxiv.org/abs/2612.29444v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan&lt;/p&gt;&lt;p&gt;Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.29444v1</guid>
+      <pubDate>Thu, 17 Dec 2026 18:59:57 +0000</pubDate>
     </item>
   </channel>
 </rss>
