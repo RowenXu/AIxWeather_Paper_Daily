@@ -7,6 +7,97 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:13:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 02:11:30 +0000</lastBuildDate>
+    <item>
+      <title>Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning</title>
+      <link>http://arxiv.org/abs/2612.35751v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Qinwen Ge, Ping He, Anne Tumlin, Soheil Kolouri, Taylor Johnson, Tyler Derr&lt;/p&gt;&lt;p&gt;Many real-world systems are inherently relational. Graph neural networks (GNNs) exploit these relationships to improve predictive utility, but their message-passing operations introduce dependencies that make formal verification computationally expensive or even infeasible. Conversely, conventional multilayer perceptrons (MLPs) are generally easier to verify but sacrifice predictive utility by ignoring graph structure&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35751v1</guid>
+      <pubDate>Mon, 21 Dec 2026 19:55:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer</title>
+      <link>http://arxiv.org/abs/2612.35771v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Peyman Milanfar, Mauricio Delbracio&lt;/p&gt;&lt;p&gt;We show that modern diffusion and flow-matching models can be understood as multi-scale generalizations of classical data-adaptive pseudo-linear filters operating on curved image manifolds. Applying an optimal denoiser in one shot blurs fine details, and naively cascading denoisers either collapses the spectrum or distorts coarse and fine scales; embedding the clean-signal predictor inside a discretized reverse-ODE step avoids both failures by blending an identity term with the denoiser across a shrinking noise aperture. For bias-free Diffusion Transformers (DiTs), including conditional classi&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35771v1</guid>
+      <pubDate>Mon, 21 Dec 2026 20:06:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Model, Many Minds: Strategy-Diversified Reasoning Is a Cross-Model Ensemble in Disguise</title>
+      <link>http://arxiv.org/abs/2612.35785v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ning Liu&lt;/p&gt;&lt;p&gt;The dominant recipe for test-time scaling is to sample more: draw many reasoning chains from one model and aggregate them. Yet chains from the same model under the same prompt share the same failure modes, so their errors are correlated and accuracy saturates well before the compute budget does. Cross-model ensembles break this correlation, but at the price of running several large models&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35785v1</guid>
+      <pubDate>Mon, 21 Dec 2026 20:13:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deconstructing Time-Series Foundation Model: From Architecture to Attribution</title>
+      <link>http://arxiv.org/abs/2612.35789v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gerardo Pastrana, Anoushka Vyas, Sina Khoshfetrat Pakazad, Henrik Ohlsson&lt;/p&gt;&lt;p&gt;Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35789v1</guid>
+      <pubDate>Mon, 21 Dec 2026 20:15:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Measuring the Value of Interaction Modeling in Human Trajectory Prediction</title>
+      <link>http://arxiv.org/abs/2612.35890v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Andrew Stratton, Christoforos Mavrogiannis&lt;/p&gt;&lt;p&gt;Interaction is prevalent in pedestrian spaces, so modeling it is central for accurate human trajectory prediction. Because interaction is hard to specify analytically, state-of-the-art models learn it implicitly through neural architectures with inter-agent functions. Recent performance gains are routinely credited to better interaction modeling, yet how much interaction contributes beyond individual motion modeling remains untested&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35890v1</guid>
+      <pubDate>Mon, 21 Dec 2026 21:41:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>On the Robustness of Geometric Graph Neural Networks to Manifold Perturbations</title>
+      <link>http://arxiv.org/abs/2612.35909v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Caio F. Deberaldini Netto, Joshua Brown, Luana Ruiz&lt;/p&gt;&lt;p&gt;When graph neural networks (GNNs) are trained on graphs built from embeddings of manifold-valued data, the graph operator is tied to the data itself, so that perturbing a handful of embeddings can reshape every edge of the underlying kernel. Whether this fragility propagates to the output of the trained GNN is the question we address in this paper. Starting from a perturbation model at the level of the embeddings, we derive deterministic, expected, and high-probability bounds on the induced Gaussian-kernel deviation, and propagate them through a GNN to obtain an end-to-end output-stability gua&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35909v1</guid>
+      <pubDate>Mon, 21 Dec 2026 21:56:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers</title>
+      <link>http://arxiv.org/abs/2612.35924v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Cunyang Wei, Abhinav Bhatele&lt;/p&gt;&lt;p&gt;Graph transformers (GTs) have emerged as a promising graph neural network approach to learn from graph data. GTs allow nodes to attend directly to other nodes, and have improved the state of the art in various areas of science from weather forecasting to molecular and materials modeling. However, full-graph GT training on graphs with millions of nodes exceeds the memory capacity and practical runtime limits of a single GPU&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35924v1</guid>
+      <pubDate>Mon, 21 Dec 2026 22:04:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection</title>
+      <link>http://arxiv.org/abs/2612.35993v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Surya Subramani, Jaskirat Singh Sudan, Hafiz Malik&lt;/p&gt;&lt;p&gt;Open zero-shot text-to-speech systems expose their sampling temperature as one argument of the inference call, yet anti-spoofing corpora mostly draw their spoofs at the published default. We build GenVariSpoof, 178,495 spoofed and 34,502 bonafide clips from ten zero-shot voice-cloning systems in four families, three bonafide sources and eight temperatures per system, with seeds shared across temperatures. Temperature changes more than fine texture: at low temperature, flow-matching systems turn a noise prompt into a stationary drone and move the cloned voice away from its target, and a higher &lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35993v1</guid>
+      <pubDate>Mon, 21 Dec 2026 23:11:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Connected-Vehicle Data Can and Cannot Verify about Congestion-Onset Warnings</title>
+      <link>http://arxiv.org/abs/2612.35999v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Md Zabirul Islam, Ruimin Ke&lt;/p&gt;&lt;p&gt;Connected-vehicle trajectories are proposed for congestion early warning, but the onset labels that score warnings come from the same sparse journeys. This paper measured how observation loss changes which onsets are labelled and which warning opportunities can be scored. One persistent-onset rule and one frozen warning protocol were applied to two California loop-detector networks and to 412 virtual detectors built from Wejo connected-vehicle journeys on three El Paso freeways&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.35999v1</guid>
+      <pubDate>Mon, 21 Dec 2026 23:22:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map</title>
+      <link>http://arxiv.org/abs/2612.36061v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Guangsheng Dong, Wenqing Hu, Xinglei Wang, Junyuan Liu, Hongping Zhang, Changcheng Kan, Tao Cheng, Huayi Wu&lt;/p&gt;&lt;p&gt;Web-map interactions such as panning, zooming, and searching generate large volumes of tile requests that reflect collective spatial attention. Forecasting these requests across multiple zoom levels is useful for both virtual-activity analysis and map-service optimization, yet existing spatio-temporal models rarely exploit the deterministic hierarchy of web-map tiles or explicitly represent time-varying spatial autocorrelation. We propose MP-STGNet, a Moran-guided Pyramid Spatio-Temporal Graph Network for multilevel OpenStreetMap tile-access forecasting&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.36061v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:45:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework</title>
+      <link>http://arxiv.org/abs/2612.36067v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Miguel Esparza, Ali Mostafavi&lt;/p&gt;&lt;p&gt;Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts are typically read in isolation from the intensity a fire would reach once it starts&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.36067v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:57:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Spatial and Seasonal Variability in the Dispersal of Microplastics and Larger Plastic Debris in Lake Ontario</title>
+      <link>http://arxiv.org/abs/2612.36071v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Leyun Feng, Jinkun Ni, Sunghwan Jung&lt;/p&gt;&lt;p&gt;The spatial distribution of microplastics and larger plastic debris in Lake Ontario depends on both release location and seasonal circulation patterns. By combining hydrodynamic analysis with Lagrangian particle tracking, we investigate particle dispersal over two seasonal cycles (December 2024-November 2026), weighting releases from seven cities by residential population and those from seven parks and beaches by annual visitation while assigning distinct Stokes numbers to particles from the two source groups. Our findings reveal contrasting seasonal patterns of particle transport and spreadin&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.36071v1</guid>
+      <pubDate>Tue, 22 Dec 2026 01:04:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders</title>
+      <link>http://arxiv.org/abs/2612.36097v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Tao Jin, Guohao Wang, Zhengwei Gu, Zeyu Wang, Songtao Peng, Shanqing Yu, Qi Xuan, Xin Zheng&lt;/p&gt;&lt;p&gt;Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators and construct poisoning sequences using target-oriented next-item predictions. However, their attack-oriented design introduces two limitations: (1) during generator training, overly restrictive formulations of target-oriented objectives may distort the generator's learned preference structure, leading to unrealistic poisoning sequences; (2) during sequence generation, repeatedly selecting similar h&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.36097v1</guid>
+      <pubDate>Tue, 22 Dec 2026 05:10:01 +0000</pubDate>
+    </item>
   </channel>
 </rss>
