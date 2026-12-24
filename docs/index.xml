@@ -7,97 +7,118 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:11:30 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 02:13:33 +0000</lastBuildDate>
     <item>
-      <title>Graph-Informed MLPs: Exploring the Utility-Verifiability Trade-off in Graph Learning</title>
-      <link>http://arxiv.org/abs/2612.35751v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Qinwen Ge, Ping He, Anne Tumlin, Soheil Kolouri, Taylor Johnson, Tyler Derr&lt;/p&gt;&lt;p&gt;Many real-world systems are inherently relational. Graph neural networks (GNNs) exploit these relationships to improve predictive utility, but their message-passing operations introduce dependencies that make formal verification computationally expensive or even infeasible. Conversely, conventional multilayer perceptrons (MLPs) are generally easier to verify but sacrifice predictive utility by ignoring graph structure&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35751v1</guid>
-      <pubDate>Mon, 21 Dec 2026 19:55:18 +0000</pubDate>
+      <title>Atom-Wise Capacity Scaling Shifts the Accuracy--Cost Frontier for Machine Learning Force Fields</title>
+      <link>http://arxiv.org/abs/2612.37931v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Joshua Futterer, Johannes Maeß, J. Thorben Frank, Klaus-Robert Müller, Wolfgang Wenzel, Stefan Chmiela&lt;/p&gt;&lt;p&gt;Machine learning force fields (MLFFs) are evolving from system-specific to broadly transferable, general-purpose models for molecular dynamics simulations. Learning from increasingly diverse chemical environments requires greater model capacity. The resulting increase in inference cost, however, limits the system sizes and simulation times accessible to molecular dynamics&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37931v1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:08:27 +0000</pubDate>
     </item>
     <item>
-      <title>From Adaptive Filtering to Diffusion Models on Natural Image Manifolds: A Primer</title>
-      <link>http://arxiv.org/abs/2612.35771v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Peyman Milanfar, Mauricio Delbracio&lt;/p&gt;&lt;p&gt;We show that modern diffusion and flow-matching models can be understood as multi-scale generalizations of classical data-adaptive pseudo-linear filters operating on curved image manifolds. Applying an optimal denoiser in one shot blurs fine details, and naively cascading denoisers either collapses the spectrum or distorts coarse and fine scales; embedding the clean-signal predictor inside a discretized reverse-ODE step avoids both failures by blending an identity term with the denoiser across a shrinking noise aperture. For bias-free Diffusion Transformers (DiTs), including conditional classi&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35771v1</guid>
-      <pubDate>Mon, 21 Dec 2026 20:06:24 +0000</pubDate>
+      <title>Generative sea ice forecasting with data-driven weather ensembles</title>
+      <link>http://arxiv.org/abs/2612.37961v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Andrew McDonald, Jonathan Smith, J. Scott Hosking, Andrew Fleming, Richard E. Turner&lt;/p&gt;&lt;p&gt;Ships in polar waters plan their routes around and among sea ice features that can shift by several kilometres overnight. Yet operational high-resolution sea ice forecasts are scarce, often deterministic and mostly limited to the Arctic, leaving ships outside well-travelled waters largely in the dark. Here we present Nilas, a generative flow matching model that produces 16-member, 15-day ensemble forecasts of daily sea ice concentration at 6.25 km resolution&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37961v1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:41:47 +0000</pubDate>
     </item>
     <item>
-      <title>One Model, Many Minds: Strategy-Diversified Reasoning Is a Cross-Model Ensemble in Disguise</title>
-      <link>http://arxiv.org/abs/2612.35785v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ning Liu&lt;/p&gt;&lt;p&gt;The dominant recipe for test-time scaling is to sample more: draw many reasoning chains from one model and aggregate them. Yet chains from the same model under the same prompt share the same failure modes, so their errors are correlated and accuracy saturates well before the compute budget does. Cross-model ensembles break this correlation, but at the price of running several large models&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35785v1</guid>
-      <pubDate>Mon, 21 Dec 2026 20:13:46 +0000</pubDate>
+      <title>Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan</title>
+      <link>http://arxiv.org/abs/2612.37969v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Francisco J. Parrado-García, Javier Vales-Alonso&lt;/p&gt;&lt;p&gt;Titan's dense atmosphere and methane-based hydrological cycle make Saturn's largest moon a major exploration target, yet thick haze hides its surface until the final kilometers of descent, preventing prior deployment planning. Conventional missions are limited to single-site or sequential exploration, missing the simultaneous wide-area in situ coverage needed to study spatially distributed, time-varying processes. To address this, we propose dropping an IoT mesh network of small sensor nodes and gateways from a descending probe to monitor broad regions concurrently, including priority sites li&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37969v1</guid>
+      <pubDate>Tue, 22 Dec 2026 21:49:20 +0000</pubDate>
     </item>
     <item>
-      <title>Deconstructing Time-Series Foundation Model: From Architecture to Attribution</title>
-      <link>http://arxiv.org/abs/2612.35789v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Gerardo Pastrana, Anoushka Vyas, Sina Khoshfetrat Pakazad, Henrik Ohlsson&lt;/p&gt;&lt;p&gt;Recent time series foundation models introduce many design changes simultaneously and are evaluated predominantly on forecasting, which obscures which design components contribute to their performance and on which tasks. This work investigates how the tokenizer, the Transformer block with its position encoding, the attention support across channels, the pretraining objective, and the synthetic data generator affect a simple patch Transformer pretrained under a single recipe. These design components are varied progressively under a fixed compute budget&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35789v1</guid>
-      <pubDate>Mon, 21 Dec 2026 20:15:23 +0000</pubDate>
+      <title>Deep learning for continuous lead-time prediction of thermoacoustic instabilities in an annular combustor</title>
+      <link>http://arxiv.org/abs/2612.37983v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Géraud Ponchet de Langlade, Mustafa A. Mohamad&lt;/p&gt;&lt;p&gt;This paper introduces a deep-learning approach for forecasting thermoacoustic instability (TAI) onset as a continuous lead-time regression problem from raw pressure signals. Rather than detecting instability or predicting its occurrence at a fixed future horizon, the proposed framework estimates the remaining time-to-onset directly from short windows of multi-sensor pressure data. The models are trained on synthetic trajectories generated by a stochastic reduced-order model of an annular combustor and are evaluated zero-shot on experimental ramp data using three pressure sensor channels&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37983v1</guid>
+      <pubDate>Tue, 22 Dec 2026 22:04:08 +0000</pubDate>
     </item>
     <item>
-      <title>Measuring the Value of Interaction Modeling in Human Trajectory Prediction</title>
-      <link>http://arxiv.org/abs/2612.35890v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Andrew Stratton, Christoforos Mavrogiannis&lt;/p&gt;&lt;p&gt;Interaction is prevalent in pedestrian spaces, so modeling it is central for accurate human trajectory prediction. Because interaction is hard to specify analytically, state-of-the-art models learn it implicitly through neural architectures with inter-agent functions. Recent performance gains are routinely credited to better interaction modeling, yet how much interaction contributes beyond individual motion modeling remains untested&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35890v1</guid>
-      <pubDate>Mon, 21 Dec 2026 21:41:35 +0000</pubDate>
+      <title>StrandXAI: Motif Localization, Spacing Generalization, and Strand Robustness in Genomics</title>
+      <link>http://arxiv.org/abs/2612.37993v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Sepehr Salem Ghahfarokhi, Mohammed Nayeem Uddin, M. Moein Esfahani, Amir Sabbaghziarani, Armin Mikler, Raj Sunderraman, Murray Patterson, Mohammed Alser&lt;/p&gt;&lt;p&gt;Attribution-based explanation methods are widely used to identify relevant sequence features in genomic deep learning models. However, accurate motif localization does not necessarily reflect a model's ability to learn relationships between genomic features. In this work, we present StrandXAI, a systematic empirical investigation of motif localization, spacing generalization, and reverse-complement robustness in genomic models&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37993v1</guid>
+      <pubDate>Tue, 22 Dec 2026 22:16:31 +0000</pubDate>
     </item>
     <item>
-      <title>On the Robustness of Geometric Graph Neural Networks to Manifold Perturbations</title>
-      <link>http://arxiv.org/abs/2612.35909v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Caio F. Deberaldini Netto, Joshua Brown, Luana Ruiz&lt;/p&gt;&lt;p&gt;When graph neural networks (GNNs) are trained on graphs built from embeddings of manifold-valued data, the graph operator is tied to the data itself, so that perturbing a handful of embeddings can reshape every edge of the underlying kernel. Whether this fragility propagates to the output of the trained GNN is the question we address in this paper. Starting from a perturbation model at the level of the embeddings, we derive deterministic, expected, and high-probability bounds on the induced Gaussian-kernel deviation, and propagate them through a GNN to obtain an end-to-end output-stability gua&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35909v1</guid>
-      <pubDate>Mon, 21 Dec 2026 21:56:08 +0000</pubDate>
+      <title>Zero-shot prediction of thermoacoustic instability precursors via phase-space reconstruction and CNN-based recurrence learning</title>
+      <link>http://arxiv.org/abs/2612.37994v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Rahul Agarwal, Mustafa A. Mohamad&lt;/p&gt;&lt;p&gt;Thermoacoustic instability poses a major challenge to the reliable operation of combustion systems, yet many existing prediction approaches rely on system-specific training data and therefore require retraining or calibration when applied to new configurations. Here, we present two frameworks for instability prediction, both based on phase-space reconstruction of scalar pressure measurements, and evaluate them on two distinct experimental setups: an annular combustor fueled with a hydrogen-methane blend exhibiting isolated instability episodes, and a small-scale methane-air combustor exhibitin&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37994v1</guid>
+      <pubDate>Tue, 22 Dec 2026 22:17:01 +0000</pubDate>
     </item>
     <item>
-      <title>Asterism: 3D Parallel Sparse Attention for Large-Scale Graph Transformers</title>
-      <link>http://arxiv.org/abs/2612.35924v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Cunyang Wei, Abhinav Bhatele&lt;/p&gt;&lt;p&gt;Graph transformers (GTs) have emerged as a promising graph neural network approach to learn from graph data. GTs allow nodes to attend directly to other nodes, and have improved the state of the art in various areas of science from weather forecasting to molecular and materials modeling. However, full-graph GT training on graphs with millions of nodes exceeds the memory capacity and practical runtime limits of a single GPU&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35924v1</guid>
-      <pubDate>Mon, 21 Dec 2026 22:04:14 +0000</pubDate>
+      <title>Tensor Geometry of Shared Representations: Information, Realizability, and Learning</title>
+      <link>http://arxiv.org/abs/2612.37997v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Zhongpai Gao&lt;/p&gt;&lt;p&gt;How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own. Consider two lists of $d$ independent standard normal variables. One task asks for the table of all products between the lists and the other for its transpose&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.37997v1</guid>
+      <pubDate>Tue, 22 Dec 2026 22:19:37 +0000</pubDate>
     </item>
     <item>
-      <title>One Free Knob: Sampling Temperature as an Untested Axis in Speech Deepfake Detection</title>
-      <link>http://arxiv.org/abs/2612.35993v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Surya Subramani, Jaskirat Singh Sudan, Hafiz Malik&lt;/p&gt;&lt;p&gt;Open zero-shot text-to-speech systems expose their sampling temperature as one argument of the inference call, yet anti-spoofing corpora mostly draw their spoofs at the published default. We build GenVariSpoof, 178,495 spoofed and 34,502 bonafide clips from ten zero-shot voice-cloning systems in four families, three bonafide sources and eight temperatures per system, with seeds shared across temperatures. Temperature changes more than fine texture: at low temperature, flow-matching systems turn a noise prompt into a stationary drone and move the cloned voice away from its target, and a higher &lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 摘要未提供更多细节，建议阅读原文。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35993v1</guid>
-      <pubDate>Mon, 21 Dec 2026 23:11:05 +0000</pubDate>
+      <title>AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis</title>
+      <link>http://arxiv.org/abs/2612.38049v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Jakob Johnson, Tolga Tasdizen&lt;/p&gt;&lt;p&gt;Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\mathrm&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38049v1</guid>
+      <pubDate>Tue, 22 Dec 2026 23:21:45 +0000</pubDate>
     </item>
     <item>
-      <title>What Connected-Vehicle Data Can and Cannot Verify about Congestion-Onset Warnings</title>
-      <link>http://arxiv.org/abs/2612.35999v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Md Zabirul Islam, Ruimin Ke&lt;/p&gt;&lt;p&gt;Connected-vehicle trajectories are proposed for congestion early warning, but the onset labels that score warnings come from the same sparse journeys. This paper measured how observation loss changes which onsets are labelled and which warning opportunities can be scored. One persistent-onset rule and one frozen warning protocol were applied to two California loop-detector networks and to 412 virtual detectors built from Wejo connected-vehicle journeys on three El Paso freeways&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.35999v1</guid>
-      <pubDate>Mon, 21 Dec 2026 23:22:02 +0000</pubDate>
+      <title>GeoCLNO: Geometry-Conditioned Complex-Linear Neural Operator for Surface Current Prediction Toward RCS Analysis of 3-D PEC Targets</title>
+      <link>http://arxiv.org/abs/2612.38170v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Ya-Ting Zhou, Yongsheng Zhou, Bing Han, Ming Jin, Fei Ma, Fan Zhang&lt;/p&gt;&lt;p&gt;Efficient surface current prediction for three?dimensional (3-D) perfect electric conductor (PEC) targets provides a physical basis for rapid electromagnetic scattering analysis in radar applications. Existing prediction methods use joint nonlinear networks to map inputs to surface current density but overlook the conditional complex linearity between incident excitation and surface current implied by the electric field integral equation at fixed geometry and frequency, remaining sensitive to incident-condition coverage in training data. More?over, surface current prediction must account for b&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38170v1</guid>
+      <pubDate>Wed, 23 Dec 2026 02:12:33 +0000</pubDate>
     </item>
     <item>
-      <title>Moran-Guided Pyramid Spatio-Temporal Graph Network for Multilevel Virtual Activity Forecasting on Web Map</title>
-      <link>http://arxiv.org/abs/2612.36061v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Guangsheng Dong, Wenqing Hu, Xinglei Wang, Junyuan Liu, Hongping Zhang, Changcheng Kan, Tao Cheng, Huayi Wu&lt;/p&gt;&lt;p&gt;Web-map interactions such as panning, zooming, and searching generate large volumes of tile requests that reflect collective spatial attention. Forecasting these requests across multiple zoom levels is useful for both virtual-activity analysis and map-service optimization, yet existing spatio-temporal models rarely exploit the deterministic hierarchy of web-map tiles or explicitly represent time-varying spatial autocorrelation. We propose MP-STGNet, a Moran-guided Pyramid Spatio-Temporal Graph Network for multilevel OpenStreetMap tile-access forecasting&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.36061v1</guid>
-      <pubDate>Tue, 22 Dec 2026 00:45:16 +0000</pubDate>
+      <title>Causal Zero-Shot State Estimation for Irregular Multivariate Time Series</title>
+      <link>http://arxiv.org/abs/2612.38200v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Omer Hazan, Zohar Sorek, Matan Pagi, Shahar Rapp, Hagai Ravid&lt;/p&gt;&lt;p&gt;Industrial sensor networks rarely produce synchronized, regularly sampled data. Channels report at different rates, on events or with delays, so at any moment only some sensors hold a current reading. Most forecasting models, however, expect a fully observed input on a regular grid&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38200v1</guid>
+      <pubDate>Wed, 23 Dec 2026 02:45:48 +0000</pubDate>
     </item>
     <item>
-      <title>Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework</title>
-      <link>http://arxiv.org/abs/2612.36067v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Miguel Esparza, Ali Mostafavi&lt;/p&gt;&lt;p&gt;Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is reported as one value per day. Furthermore, ignition forecasts are typically read in isolation from the intensity a fire would reach once it starts&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.36067v1</guid>
-      <pubDate>Tue, 22 Dec 2026 00:57:15 +0000</pubDate>
+      <title>Self-Sampling Guess-Verify-Refine: Fast and Exact Top-K Selection for Long-Context Sparse Attention across GPU Generations</title>
+      <link>http://arxiv.org/abs/2612.38217v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Long Cheng, Ritchie Zhao, Yue Weng, Min Li, Timmy Liu, Xianjie Qiao, Kefeng Duan, Meng Wang&lt;/p&gt;&lt;p&gt;In long-context sparse attention, radix selection scans each score row repeatedly. Temporal Guess-Verify-Refine (GVR) accelerates exact top-K selection by exploiting correlations between decoding steps. We present self-sampling GVR, a stateless generalization for both prefill and decode&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38217v1</guid>
+      <pubDate>Wed, 23 Dec 2026 03:03:53 +0000</pubDate>
     </item>
     <item>
-      <title>Spatial and Seasonal Variability in the Dispersal of Microplastics and Larger Plastic Debris in Lake Ontario</title>
-      <link>http://arxiv.org/abs/2612.36071v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Leyun Feng, Jinkun Ni, Sunghwan Jung&lt;/p&gt;&lt;p&gt;The spatial distribution of microplastics and larger plastic debris in Lake Ontario depends on both release location and seasonal circulation patterns. By combining hydrodynamic analysis with Lagrangian particle tracking, we investigate particle dispersal over two seasonal cycles (December 2024-November 2026), weighting releases from seven cities by residential population and those from seven parks and beaches by annual visitation while assigning distinct Stokes numbers to particles from the two source groups. Our findings reveal contrasting seasonal patterns of particle transport and spreadin&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.36071v1</guid>
-      <pubDate>Tue, 22 Dec 2026 01:04:38 +0000</pubDate>
+      <title>Diffusion-based Generative Modeling for Accelerating Atmospheric Data Assimilation</title>
+      <link>http://arxiv.org/abs/2612.38227v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Melissa Adrian, Dibyajyoti Chakraborty, Laura Dailey, Himanshu Singh, Steven J. Greybush, Ricardo Todling, Romit Maulik&lt;/p&gt;&lt;p&gt;Generative modeling approaches have shown success in emulating physical systems at high resolutions. The atmospheric sciences have particularly seen the successes of generative modeling for short-term weather predictions. With these computationally efficient generative models, large ensembles can be quickly generated, which has vast implications for accelerating ensemble-based data assimilation&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38227v1</guid>
+      <pubDate>Wed, 23 Dec 2026 03:14:59 +0000</pubDate>
     </item>
     <item>
-      <title>CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders</title>
-      <link>http://arxiv.org/abs/2612.36097v1</link>
-      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Tao Jin, Guohao Wang, Zhengwei Gu, Zeyu Wang, Songtao Peng, Shanqing Yu, Qi Xuan, Xin Zheng&lt;/p&gt;&lt;p&gt;Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to promote target items. Existing autoregressive methods train surrogate generators and construct poisoning sequences using target-oriented next-item predictions. However, their attack-oriented design introduces two limitations: (1) during generator training, overly restrictive formulations of target-oriented objectives may distort the generator's learned preference structure, leading to unrealistic poisoning sequences; (2) during sequence generation, repeatedly selecting similar h&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;/p&gt;</description>
-      <guid isPermaLink="false">2612.36097v1</guid>
-      <pubDate>Tue, 22 Dec 2026 05:10:01 +0000</pubDate>
+      <title>Gated and Higher-Rank Delta Learning</title>
+      <link>http://arxiv.org/abs/2612.38228v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Steve Ta, Yifan Zhang, Shuzhen Li, Jianyi Zhang, Hossein Valavi&lt;/p&gt;&lt;p&gt;Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by $γ_l=1-η_lλ_l$&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38228v1</guid>
+      <pubDate>Wed, 23 Dec 2026 03:16:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Testing High-Dimensional Forecasts against Autoregressive Benchmarks</title>
+      <link>http://arxiv.org/abs/2612.38230v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Hasan Fallahgoul&lt;/p&gt;&lt;p&gt;Out-of-sample tests of whether many predictors improve on an autoregressive benchmark credit the larger model with the variance of its estimation noise. When the benchmark regresses on lags of the target, as the HAR does in volatility forecasting, the forecast weights depend on the innovations they multiply and the credit is miscentred. I integrate by parts in the standardised shocks of a GARCH recursion with Student-$t$ shocks and obtain a corrected forecast-encompassing statistic that has conditional mean zero at every origin under the null of no incremental signal&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;br/&gt;- 任务：降尺度/预报/临近预测等应用场景。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38230v1</guid>
+      <pubDate>Wed, 23 Dec 2026 03:17:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Out-of-Distribution Generalization of Neural Operators via Active Geometry Synthesis</title>
+      <link>http://arxiv.org/abs/2612.38241v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Nima Hosseini Dashtbayaz, Olga Trichtchenko, Boyu Wang&lt;/p&gt;&lt;p&gt;Training neural operators for PDEs over complex geometries requires high-quality simulation datasets that are often designed by careful parameterization of a few specific shapes, yielding geometries that cover a range of physical dynamics close to those of the base shapes. Still, as seemingly small changes in the geometry can induce widely different physical dynamics, neural operators trained with such data generalize poorly to unseen geometric features that may arise in engineering and design optimization. In this work, we propose Active Geometry Synthesis (AGS), a novel geometric active lear&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 数据：包含再分析/卫星/观测等来源。&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38241v1</guid>
+      <pubDate>Wed, 23 Dec 2026 03:24:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Separable latent evolution DeepONet for temporal extrapolation and efficient training on fine spatial grids</title>
+      <link>http://arxiv.org/abs/2612.38293v1</link>
+      <description>&lt;p&gt;&lt;b&gt;Authors:&lt;/b&gt; Tej Sai Kakumanu, Somdatta Goswami&lt;/p&gt;&lt;p&gt;Accurate temporal extrapolation remains a challenge for neural operators applied to time-dependent partial differential equations (PDEs). Conventional DeepONets with a space-time trunk encounter time inputs outside the training interval, while autoregressive models accumulate errors over successive predictions. Time-integrated neural operators that advance the physical field require network evaluations over the entire grid at each integration stage&lt;br/&gt;&lt;br/&gt;要点：&lt;br/&gt;- 方法：采用机器学习/深度学习模型。&lt;/p&gt;</description>
+      <guid isPermaLink="false">2612.38293v1</guid>
+      <pubDate>Wed, 23 Dec 2026 04:22:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
